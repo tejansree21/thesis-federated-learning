@@ -148,7 +148,7 @@ BODY = [
       "weighting schemes of Section {S:design}. The state of each mechanism (global weights plus control variates or personal heads) was checkpointed after every round so that "
       "unattended runs could resume after interruption. Accuracy was tracked each round on the 1,994-image set; the 300-scan set was left untouched until the final RQ1 measurement."),
 ("h2", "meth_rq", "Evaluation protocol for the research questions"),
-("p", "RQ1 is \u0394acc(k) = AUC(federated, mechanism k) \u2212 AUC(centralized), macro one-vs-rest AUC over the four named classes on the 300-scan set. RQ2 is the mean IoU between "
+("p", "RQ1 is \u0394AUC(k) = AUC(federated, mechanism k) \u2212 AUC(centralized), macro one-vs-rest AUC over the four named classes on the 300-scan set. RQ2 is the mean IoU between "
       "an occlusion-sensitivity map and the radiologist mask for the 51 BraTS-Africa patients, computed identically for the centralized model and one federated checkpoint (seed-1 FedProx). "
       "RQ3 is accuracy after a fixed three rounds of DP-SGD with epsilon swept over 1, 3, 8 and no privacy, reporting the epsilon actually spent by the Opacus accountant, not only the target."),
 ("h2", "meth_cms", "Case-study design: CMS Medicare inpatient payments"),
@@ -238,7 +238,7 @@ BODY = [
 ("p", "The CMS dashboard is the fedplug workbench, a web app that runs the mechanisms on uploaded per-site CSV files, or on a sample of the CMS table, and returns a verdict. It checks that averaging is "
       "possible, profiles the sites, tunes learning rate and rounds per method on validation rows in fair mode, shows every method against a baseline that needs no training, reports paired bootstrap differences "
       "(reliable only if the interval excludes zero and at least 80% of seeds agree), draws a per-site heatmap and ends with an explicit panel on what not to conclude. Uploads are CSV and numeric arrays only "
-      "(no pickle), the server accepts connections from the local machine only, with a per-launch token, and nothing leaves it."),
+      "(no pickle), the server accepts connections from the local machine only, with a per-launch token, and nothing leaves it. The linked page is a static export of one tuned run on the CMS sample, written by the workbench; the live application runs from the artefact."),
 ("tab", "dash", "The two companion dashboards.",
     ["Dashboard", "What it shows", "Link"],
     [["Simulation dashboard (replay of the brain-MRI experiments)", "Six mechanisms x three seeds, round animation, aggregation weights, SCAFFOLD divergence, privacy sweep; no training on open", ("link", "LINK_REPLAY")],
@@ -332,15 +332,15 @@ BODY = [
      ["\u221e (no privacy)", "n/a", "85.31%", "65.40 \u2192 81.64 \u2192 85.31"]],
     [2.8, 4.2, 3.0, 5.9], 10),
 ("h2", "e6", "Detection accuracy against the centralized model (RQ1)"),
-("p", "{T:rq1} gives \u0394acc(k) over three seeds. SCAFFOLD's checkpoints were confirmed to be entirely NaN, so its AUC is reported as N/A rather than a fabricated near-random value. "
+("p", "{T:rq1} gives \u0394AUC(k) over three seeds. SCAFFOLD's checkpoints were confirmed to be entirely NaN, so its AUC is reported as N/A rather than a fabricated near-random value. "
       "All five mechanisms that trained lose between 0.20 and 0.58 AUC points against the centralized model, which is the defensible RQ1 statement. A one-way ANOVA across the five gives F = 1.15, p = 0.39. Their ordering (FedAvg, FedPer, FedProx, "
       "confound-aware, adaptive) is not reliable: adjacent gaps are smaller than the seed SD of FedProx (0.0046) and confound-aware (0.0034), and the AUC ordering differs from the accuracy ordering "
       "(adaptive weighting is tied first on accuracy but last on AUC; confound-aware's four-point accuracy cost is only 0.56 points of AUC). Two structural caveats apply. The centralized "
-      "model was selected on this same 300-scan set, so it sits near its own ceiling (AUC 0.99998; it misclassifies two meningiomas as glioma) and \u0394acc(k) can only be zero or "
-      "negative whatever the true strength of a mechanism. And because 256 of the 300 scans share sources with training clients, \u0394acc(k) compares generalisation to unseen patients from "
+      "model was selected on this same 300-scan set, so it sits near its own ceiling (AUC 0.99998; it misclassifies two meningiomas as glioma) and \u0394AUC(k) can only be zero or "
+      "negative whatever the true strength of a mechanism. And because 256 of the 300 scans share sources with training clients, \u0394AUC(k) compares generalisation to unseen patients from "
       "the training sources, not to a new institution ({F:auc})."),
-("tab", "rq1", "RQ1: macro one-vs-rest AUC on the 300-scan set and \u0394acc(k) against the centralized model (mean \u00b1 sample SD, three seeds).",
-    ["Mechanism", "AUC", "\u0394acc(k)"],
+("tab", "rq1", "RQ1: macro one-vs-rest AUC on the 300-scan set and \u0394AUC(k) against the centralized model (mean \u00b1 sample SD, three seeds).",
+    ["Mechanism", "AUC", "\u0394AUC(k)"],
     [["Centralized (BiomedCLIP)", "0.999983 (one model)", "\u2014"],
      ["FedAvg", "0.9980 \u00b1 0.0008", "\u22120.0020"],
      ["FedPer", "0.9975 \u00b1 0.0008", "\u22120.0025"],

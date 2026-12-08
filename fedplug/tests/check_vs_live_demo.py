@@ -1,6 +1,7 @@
 """Cross-check: run every fedplug mechanism on the live demo's eight hospitals and compare with the audited curves in
-live/live_run_results.json (default learning rate, 15 rounds). The live demo sends float32 on the wire and fedplug does
-not, so curves agree closely but not bit-for-bit. Run:  python -m fedplug.tests.check_vs_live_demo"""
+live/live_run_results.json (default learning rate, 15 rounds). Six mechanisms agree exactly; FedPer differs by up to
+1.38 points because the live demo scores each hospital's model straight after local training while fedplug scores the aggregated backbone
+with the hospital's own head (see DESIGN.md). Run:  python -m fedplug.tests.check_vs_live_demo"""
 import json
 import os
 import sys

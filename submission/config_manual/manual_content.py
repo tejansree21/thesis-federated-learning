@@ -17,7 +17,7 @@ BODY = [
 ("p", "The artefact has five parts. The first is the brain-MRI federated-learning harness (folder fl): eight hospital clients, six aggregation mechanisms, a differential-privacy sweep and an explanation-fidelity test. "
       "The second is fedplug (folder fedplug), a model-agnostic layer that runs the same mechanisms on any model and any tabular data. The third is the CMS Medicare payment case study (folder cms), which uses fedplug on public data. "
       "The fourth is a pair of dashboards for the brain experiments: a replay of the logged runs (folder viz) and a live demonstration with one server and eight hospital processes (folder live). "
-      "The fifth is the fedplug workbench (folder workbench), a local web application that runs the mechanisms on data the user uploads and writes a verdict. The CMS dashboard referred to in the report is this workbench loaded with its CMS example."),
+      "The fifth is the fedplug workbench (folder workbench), a local web application that runs the mechanisms on data the user uploads and writes a verdict. The CMS dashboard referred to in the report is a static export of the verdict page this workbench writes for its CMS example; the workbench itself runs on the reader's machine."),
 ("h2", "levels", "What can be reproduced, and what it needs"),
 ("p", "Reproduction is described in three levels because the brain-image data are too large and too restricted to ship with the artefact. Level 0 needs only Python and re-derives every number in the report from the stored result files. "
       "Level 1 adds a download of public CMS data and re-runs the CMS study and the dashboards. Level 2 repeats the brain-MRI training and needs a GPU and the image collections; it is documented here but cannot be executed from the package alone. "
@@ -204,6 +204,7 @@ BODY = [
 ("code", "python workbench\\server.py"),
 ("p", "The server prints an address of the form http://127.0.0.1:8765/#<token> and listens on 127.0.0.1 only. Open exactly that address: every request needs the per-launch token, so the page works from that link and from no other. Stop the server with Ctrl+C. "
       "Uploads are written to workbench/sessions (not tracked by git) and the button Delete my data removes them. The steps are:"),
+("p", "The static page linked from the report was written without the browser by python workbench\make_example_report.py --fair --rounds 30 --seeds 3 (about 11 minutes; without --fair it uses quick mode and takes about 22 seconds). It needs the CMS download of {S:cmsdata}."),
 ("p", "Step 1, add data. Drop one CSV per site, or one CSV with a column that names the site, optionally with a starting-weights .npz file; or press one of the three examples. CMS Medicare inpatient payments needs the files of {S:cmsdata} and loads a 20% sample (51 states, 29,285 rows)."),
 ("p", "Step 2, describe and check. Choose the target column, the task (detected automatically), the site column, an optional group column whose whole groups are held out as an unseen-groups test, and the model (neural network or linear). "
       "Check this federation reports whether federated averaging is possible and profiles the sites ({F:wb2})."),
@@ -224,7 +225,7 @@ BODY = [
      ["Live demonstration, unit and end-to-end", "cd live; python test_live.py", "12 of 12 passed (both environments)"],
      ["Workbench and fedplug", "python -m pytest workbench/tests fedplug/tests", "52 passed (new environment)"],
      ["All tests including the brain harness", "python -m pytest workbench/tests fedplug/tests tests", "56 passed (thesis environment; the 4 brain-harness tests need Level 2 packages)"],
-     ["fedplug against the live demonstration", "python -m fedplug.tests.check_vs_live_demo", "Six of seven mechanisms identical over 15 rounds; FedPer differs by at most 1.38 points (the demo sends float32, fedplug does not)"],
+     ["fedplug against the live demonstration", "python -m fedplug.tests.check_vs_live_demo", "Six of seven mechanisms identical over 15 rounds; FedPer differs by at most 1.38 points because the demo scores each hospital's model straight after local training and fedplug scores the aggregated backbone with the hospital's own head"],
      ["Statistics, replay build, CMS analyses", "stats_tests.py, build_replay_dashboard.py, analyze_cms.py, analyze_budget.py", "Run without error in the new environment; tracked outputs unchanged apart from last-digit floating-point differences in stats_results.json"],
      ["Workbench launch and CMS example", "python workbench/server.py", "Started; the CMS example loaded, passed the check, and a short run returned a verdict ({F:wb2} to {F:wb4})"]],
     [5.0, 5.6, 5.3], 8.5),
