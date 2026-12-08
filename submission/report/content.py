@@ -6,8 +6,9 @@ against the thesis file before building.  Tokens {S:key} {F:key} {T:key} are res
 FIG = r"D:\from desktop\thesis-federated-learning\writing\figures_v2"
 FIG2 = r"D:\from desktop\thesis-federated-learning\submission\report"
 # Public URLs of the two dashboards. None = not yet published; the build then prints a red placeholder so it cannot be missed.
-LINK_REPLAY = None
-LINK_CMS = None
+LINK_REPO = "https://github.com/tejansree21/thesis-federated-learning"
+LINK_REPLAY = "https://tejansree21.github.io/thesis-federated-learning/replay_dashboard.html"
+LINK_CMS = "https://tejansree21.github.io/thesis-federated-learning/cms_example.html"
 
 
 TITLE = "Explainable Federated Learning for Multi-Cancer Detection: A Cross-Modality Medical Imaging Framework"
@@ -241,7 +242,7 @@ BODY = [
 ("tab", "dash", "The two companion dashboards.",
     ["Dashboard", "What it shows", "Link"],
     [["Simulation dashboard (replay of the brain-MRI experiments)", "Six mechanisms x three seeds, round animation, aggregation weights, SCAFFOLD divergence, privacy sweep; no training on open", ("link", "LINK_REPLAY")],
-     ["CMS dashboard (fedplug workbench)", "Runs the mechanisms on site CSVs or the CMS sample; baselines, paired intervals, verdict and what not to conclude", ("link", "LINK_CMS")]],
+     ["CMS dashboard (fedplug workbench)", "Exported verdict page of one tuned run on the CMS sample (static; the live app runs from the artefact): baselines, paired intervals, verdict and what not to conclude", ("link", "LINK_CMS")]],
     [5.0, 7.4, 3.5], 9.5),
 ("h1", "eval", "Evaluation"),
 ("h2", "e1", "Architecture selection"),

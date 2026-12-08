@@ -72,7 +72,7 @@ BODY = [
     ["Item", "Link or location"],
     [["Artefact package (code, results, this manual)", ("link", "LINK_REPO")],
      ["Replay dashboard (brain experiments)", ("link", "LINK_REPLAY")],
-     ["CMS dashboard (fedplug workbench with the CMS example)", ("link", "LINK_CMS")],
+     ["CMS dashboard: exported verdict page of the fedplug workbench on the CMS example (static page of one tuned run; the live workbench runs locally)", ("link", "LINK_CMS")],
      ["Replay dashboard inside the package", "viz/replay_dashboard.html (open it in a browser, or run OPEN_REPLAY.bat)"],
      ["Workbench inside the package", "python workbench/server.py, then open the printed address ({S:wb})"]],
     [6.4, 9.5], 9.5),
