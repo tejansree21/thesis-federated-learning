@@ -1,0 +1,58 @@
+{
+  "centralized_v5": {
+    "auc": 0.999982905982906,
+    "n_used": 270,
+    "n_total_4class": 270,
+    "not_4_classes_acc": 0.0,
+    "not_4_classes_n": 30
+  },
+  "fedavg": {
+    "auc": 0.9987008547008547,
+    "n_used": 270,
+    "n_total_4class": 270,
+    "not_4_classes_acc": 0.0,
+    "not_4_classes_n": 30
+  },
+  "fedprox": {
+    "auc": 0.9996771130104464,
+    "n_used": 270,
+    "n_total_4class": 270,
+    "not_4_classes_acc": 0.0,
+    "not_4_classes_n": 30
+  },
+  "scaffold": {
+    "auc": null,
+    "n_used": 0,
+    "n_total_4class": 270,
+    "not_4_classes_acc": 0.0,
+    "not_4_classes_n": 30
+  },
+  "adaptive": {
+    "auc": 0.9947008547008547,
+    "n_used": 270,
+    "n_total_4class": 270,
+    "not_4_classes_acc": 0.0,
+    "not_4_classes_n": 30
+  },
+  "confound": {
+    "auc": 0.9918138651471985,
+    "n_used": 270,
+    "n_total_4class": 270,
+    "not_4_classes_acc": 0.0,
+    "not_4_classes_n": 30
+  },
+  "fedper": {
+    "auc": 0.9977540360873695,
+    "per_client_auc": {
+      "kaggle_nickparvar": 0.996997150997151,
+      "kaggle_sartaj_br35h": 0.9970636277302944,
+      "cheng_figshare": 0.9972098765432098,
+      "utsw_glioma": 0.9979658119658119,
+      "openneuro_eu_gbm": 0.9980854700854701,
+      "upenn_gbm_train": 0.9980854700854701,
+      "remind_glioma": 0.9981538461538462,
+      "aomic_notumor": 0.9984710351377017
+    },
+    "n_clients_used": 8
+  }
+}

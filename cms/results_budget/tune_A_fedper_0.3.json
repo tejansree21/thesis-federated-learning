@@ -1,0 +1,1 @@
+{"fs": "A", "method": "fedper", "lr": 0.3, "val_macro_rmse": {"30": 0.27105681970898265, "100": null, "300": null}, "seconds": 75.4660394191742}

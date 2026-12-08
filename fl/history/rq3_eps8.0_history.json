@@ -1,0 +1,155 @@
+[
+  {
+    "round": 1,
+    "eval": {
+      "loss": 2.3963727375927757,
+      "accuracy": 0.2723169508525577,
+      "n": 1994
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 2.3915879796312804,
+        "epsilon_spent": 6.404910478321894
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 2.530643057436069,
+        "epsilon_spent": 6.414686828649333
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 1.8967351632115121,
+        "epsilon_spent": 6.4272789301926805
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 0.10554710783036421,
+        "epsilon_spent": 6.409698986114582
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.2627920509756029,
+        "epsilon_spent": 6.456738286392304
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 0.3690442834346299,
+        "epsilon_spent": 6.464218716385296
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.6310971851972554,
+        "epsilon_spent": 6.8692647494903705
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 0.7670797592763415,
+        "epsilon_spent": 6.397252361387434
+      }
+    ],
+    "elapsed_sec": 4418.9110724925995
+  },
+  {
+    "round": 2,
+    "eval": {
+      "loss": 2.185808559717123,
+      "accuracy": 0.31444332998996993,
+      "n": 1994
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 2.09123026792572,
+        "epsilon_spent": 5.124056640752341
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 1.9922578148246999,
+        "epsilon_spent": 5.1048260560158
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 1.8878401444283324,
+        "epsilon_spent": 5.0655544837832815
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 0.050882531882119345,
+        "epsilon_spent": 5.116921841095427
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.2417162522601589,
+        "epsilon_spent": 5.057370108969258
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 0.1998164776753075,
+        "epsilon_spent": 5.0487091037269884
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.4151979950567087,
+        "epsilon_spent": 4.968534623504337
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 0.3490663298999755,
+        "epsilon_spent": 5.121885035017253
+      }
+    ],
+    "elapsed_sec": 3955.507169485092
+  },
+  {
+    "round": 3,
+    "eval": {
+      "loss": 2.064042829343285,
+      "accuracy": 0.3440320962888666,
+      "n": 1994
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 1.9302753325259514,
+        "epsilon_spent": 5.916874683975902
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 1.7238029732138125,
+        "epsilon_spent": 5.920367813291625
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 1.9153604847554382,
+        "epsilon_spent": 5.913853901491341
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 0.04048735000142,
+        "epsilon_spent": 5.920444858657166
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.26150716851775846,
+        "epsilon_spent": 5.927732776894116
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 0.15169620787512736,
+        "epsilon_spent": 5.923808588365657
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.3089386218360492,
+        "epsilon_spent": 6.123447660611232
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 0.1577981946963814,
+        "epsilon_spent": 5.910123172268588
+      }
+    ],
+    "elapsed_sec": 5088.495769500732
+  }
+]

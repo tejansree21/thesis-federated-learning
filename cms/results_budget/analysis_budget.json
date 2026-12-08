@@ -1,0 +1,356 @@
+{
+ "chosen": {
+  "A|fedavg": {
+   "lr": 0.3,
+   "rounds": 100,
+   "val_macro_rmse": 0.29033544932026617,
+   "n_candidates": 12
+  },
+  "A|fedper": {
+   "lr": 0.03,
+   "rounds": 300,
+   "val_macro_rmse": 0.2491123395215269,
+   "n_candidates": 10
+  },
+  "A|scaffold": {
+   "lr": 0.01,
+   "rounds": 300,
+   "val_macro_rmse": 0.29071929931222085,
+   "n_candidates": 9
+  },
+  "A|centralised": {
+   "lr": 0.01,
+   "rounds": null,
+   "val_macro_rmse": 0.29063676684900797,
+   "n_candidates": 4
+  },
+  "B|fedavg": {
+   "lr": 0.1,
+   "rounds": 300,
+   "val_macro_rmse": 0.2433963725525338,
+   "n_candidates": 10
+  },
+  "B|fedper": {
+   "lr": 0.03,
+   "rounds": 300,
+   "val_macro_rmse": 0.18472185172723,
+   "n_candidates": 10
+  },
+  "B|scaffold": {
+   "lr": 0.01,
+   "rounds": 300,
+   "val_macro_rmse": 0.24094189382342873,
+   "n_candidates": 6
+  },
+  "B|centralised": {
+   "lr": 0.01,
+   "rounds": null,
+   "val_macro_rmse": 0.24305336282960377,
+   "n_candidates": 4
+  }
+ },
+ "macro": {
+  "A|T1|drg_mean": 0.3002901710484039,
+  "A|T1|local": 0.4641748005345069,
+  "A|T1|centralised": 0.2995221864198916,
+  "A|T1|centralised_tuned": 0.2995221864198916,
+  "A|T1|fedavg": 0.320395800003313,
+  "A|T1|fedavg_tuned": 0.29988793586679247,
+  "A|T1|fedper": 0.35095932290791393,
+  "A|T1|fedper_tuned": 0.2607408111899824,
+  "A|T1|scaffold": 0.32307211299523825,
+  "A|T1|scaffold_tuned": 0.3087732718474424,
+  "A|T2|drg_mean": 0.28167248772364417,
+  "A|T2|local": 0.44949456536360105,
+  "A|T2|centralised": 0.2812452163735144,
+  "A|T2|centralised_tuned": 0.2812452163735144,
+  "A|T2|fedavg": 0.29957022410065004,
+  "A|T2|fedavg_tuned": 0.2804215833488028,
+  "A|T2|fedper": 0.3386104362399994,
+  "A|T2|fedper_tuned": 0.25992754468080015,
+  "A|T2|scaffold": 0.30342077772777387,
+  "A|T2|scaffold_tuned": 0.28720233349137175,
+  "A|T3|drg_mean": 0.3055245652249899,
+  "A|T3|local": 0.45022195480607674,
+  "A|T3|centralised": 0.306696364838295,
+  "A|T3|centralised_tuned": 0.306696364838295,
+  "A|T3|fedavg": 0.3248235541959163,
+  "A|T3|fedavg_tuned": 0.30575122563476925,
+  "A|T3|fedper": 0.35125233403398737,
+  "A|T3|fedper_tuned": 0.2667090355429823,
+  "A|T3|scaffold": 0.32681831372312975,
+  "A|T3|scaffold_tuned": 0.31604910077997816,
+  "B|T1|drg_mean": 0.3002901710484039,
+  "B|T1|local": 0.28005066496586045,
+  "B|T1|centralised": 0.2415585629291615,
+  "B|T1|centralised_tuned": 0.2415585629291615,
+  "B|T1|fedavg": 0.3276774757166244,
+  "B|T1|fedavg_tuned": 0.24308361122816144,
+  "B|T1|fedper": 0.27071582374677494,
+  "B|T1|fedper_tuned": 0.18410317349380778,
+  "B|T1|scaffold": 0.31891929705265853,
+  "B|T1|scaffold_tuned": 0.24128618153348932,
+  "B|T2|drg_mean": 0.28167248772364417,
+  "B|T2|local": 0.3092159651376552,
+  "B|T2|centralised": 0.23602086880423273,
+  "B|T2|centralised_tuned": 0.23602086880423273,
+  "B|T2|fedavg": 0.3257610795612972,
+  "B|T2|fedavg_tuned": 0.2380397592258487,
+  "B|T2|fedper": 0.2919853198205151,
+  "B|T2|fedper_tuned": 0.2063924028516566,
+  "B|T2|scaffold": 0.3160434184076091,
+  "B|T2|scaffold_tuned": 0.2386946439368256,
+  "B|T3|drg_mean": 0.3055245652249899,
+  "B|T3|local": 0.27824834052588077,
+  "B|T3|centralised": 0.24703028904473787,
+  "B|T3|centralised_tuned": 0.24703028904473787,
+  "B|T3|fedavg": 0.32999054585134696,
+  "B|T3|fedavg_tuned": 0.24732857577714823,
+  "B|T3|fedper": 0.27124788769154423,
+  "B|T3|fedper_tuned": 0.18983494409868581,
+  "B|T3|scaffold": 0.32174940233281374,
+  "B|T3|scaffold_tuned": 0.24764229939172672
+ },
+ "paired": {
+  "Q1 tuned FedAvg vs DRG-mean lookup|A|T1": {
+   "mean": -0.0004022351816114403,
+   "lo": -0.0029388956633662907,
+   "hi": 0.0024302008943324575,
+   "agree": 3,
+   "n": 5,
+   "supported": false
+  },
+  "Q1 tuned FedAvg vs DRG-mean lookup|B|T1": {
+   "mean": -0.057206559820242454,
+   "lo": -0.07047462432762604,
+   "hi": -0.04324871931434234,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Q2 tuned FedAvg vs tuned centralised|A|T1": {
+   "mean": 0.0003657494469009059,
+   "lo": -0.0018098294705633604,
+   "hi": 0.002423326169570464,
+   "agree": 3,
+   "n": 5,
+   "supported": false
+  },
+  "Q2 tuned FedAvg vs tuned centralised|A|T2": {
+   "mean": -0.000823633024711666,
+   "lo": -0.003974741151312663,
+   "hi": 0.002191977743309894,
+   "agree": 4,
+   "n": 5,
+   "supported": false
+  },
+  "Q2 tuned FedAvg vs tuned centralised|B|T1": {
+   "mean": 0.0015250482989999392,
+   "lo": -0.003667354850509573,
+   "hi": 0.0068871192476669405,
+   "agree": 4,
+   "n": 5,
+   "supported": false
+  },
+  "Q2 tuned FedAvg vs tuned centralised|B|T2": {
+   "mean": 0.0020188904216159355,
+   "lo": -0.0038106073658365335,
+   "hi": 0.008161469760761535,
+   "agree": 4,
+   "n": 5,
+   "supported": false
+  },
+  "Q3 tuned FedPer vs tuned FedAvg|A|T1": {
+   "mean": -0.03914712467681005,
+   "lo": -0.05130332446397084,
+   "hi": -0.028006519686620452,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Q3 tuned FedPer vs tuned FedAvg|A|T2": {
+   "mean": -0.020494038668002673,
+   "lo": -0.03415531732066171,
+   "hi": -0.008164605386923823,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Q3 tuned FedPer vs tuned FedAvg|A|T3": {
+   "mean": -0.03904219009178689,
+   "lo": -0.05241464125351034,
+   "hi": -0.026965163044188882,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Q3 tuned FedPer vs tuned FedAvg|B|T1": {
+   "mean": -0.058980437734353665,
+   "lo": -0.08429988743676349,
+   "hi": -0.04083369946241023,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Q3 tuned FedPer vs tuned FedAvg|B|T2": {
+   "mean": -0.031647356374192095,
+   "lo": -0.05677680861289579,
+   "hi": -0.012815825622513148,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Q3 tuned FedPer vs tuned FedAvg|B|T3": {
+   "mean": -0.05749363167846242,
+   "lo": -0.08575663855916943,
+   "hi": -0.038673887002182085,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Q3b registered FedPer vs registered FedAvg (for reference)|A|T1": {
+   "mean": 0.030563522904600897,
+   "lo": 0.013612918195116836,
+   "hi": 0.04801853501257525,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Q3b registered FedPer vs registered FedAvg (for reference)|A|T2": {
+   "mean": 0.03904021213934938,
+   "lo": 0.022406830425526308,
+   "hi": 0.05639136808201929,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Q3b registered FedPer vs registered FedAvg (for reference)|B|T1": {
+   "mean": -0.056961651969849446,
+   "lo": -0.09083104303609592,
+   "hi": -0.033489904949817684,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Q3b registered FedPer vs registered FedAvg (for reference)|B|T2": {
+   "mean": -0.03377575974078212,
+   "lo": -0.06789332770377297,
+   "hi": -0.008362058845822267,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Q4 local-only (registered) vs tuned FedAvg|A|T1": {
+   "mean": 0.16428686466771444,
+   "lo": 0.13177827607447665,
+   "hi": 0.19701231302354602,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Q4 local-only (registered) vs tuned FedAvg|A|T2": {
+   "mean": 0.16907298201479826,
+   "lo": 0.13899029544051425,
+   "hi": 0.20034506956378856,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Q4 local-only (registered) vs tuned FedAvg|B|T1": {
+   "mean": 0.036967053737699006,
+   "lo": 0.005047586660144848,
+   "hi": 0.05997763547415225,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Q4 local-only (registered) vs tuned FedAvg|B|T2": {
+   "mean": 0.07117620591180647,
+   "lo": 0.040300889464227115,
+   "hi": 0.0946777535947524,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Q5 tuned SCAFFOLD vs tuned FedAvg|A|T1": {
+   "mean": 0.008885335980649984,
+   "lo": 0.004627201948358099,
+   "hi": 0.014087339554862355,
+   "agree": 3,
+   "n": 5,
+   "supported": false
+  },
+  "Q5 tuned SCAFFOLD vs tuned FedAvg|A|T2": {
+   "mean": 0.00678075014256905,
+   "lo": 0.0016653999572450054,
+   "hi": 0.012502041073530168,
+   "agree": 3,
+   "n": 5,
+   "supported": false
+  },
+  "Q5 tuned SCAFFOLD vs tuned FedAvg|B|T1": {
+   "mean": -0.0017974296946720934,
+   "lo": -0.004659191141915069,
+   "hi": 0.001125459394067028,
+   "agree": 5,
+   "n": 5,
+   "supported": false
+  },
+  "Q5 tuned SCAFFOLD vs tuned FedAvg|B|T2": {
+   "mean": 0.0006548847109769198,
+   "lo": -0.002318096553979389,
+   "hi": 0.0037239372713997712,
+   "agree": 3,
+   "n": 5,
+   "supported": false
+  },
+  "Effect of tuning: tuned FedAvg minus registered FedAvg|A|T1": {
+   "mean": -0.020507864136520584,
+   "lo": -0.023781247027314743,
+   "hi": -0.017595570497439362,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Effect of tuning: tuned FedAvg minus registered FedAvg|A|T2": {
+   "mean": -0.01914864075184729,
+   "lo": -0.021519855219214894,
+   "hi": -0.01689374881838614,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Effect of tuning: tuned FedAvg minus registered FedAvg|B|T1": {
+   "mean": -0.08459386448846296,
+   "lo": -0.09933104834455161,
+   "hi": -0.07137460351727783,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Effect of tuning: tuned FedAvg minus registered FedAvg|B|T2": {
+   "mean": -0.08772132033544851,
+   "lo": -0.10313899554211577,
+   "hi": -0.07382748483219666,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  },
+  "Tuned centralised vs DRG-mean lookup|A|T1": {
+   "mean": -0.0007679846285123461,
+   "lo": -0.004523246442547145,
+   "hi": 0.0033249543232990613,
+   "agree": 4,
+   "n": 5,
+   "supported": false
+  },
+  "Tuned centralised vs DRG-mean lookup|B|T1": {
+   "mean": -0.058731608119242384,
+   "lo": -0.07015859873106838,
+   "hi": -0.0468512849711403,
+   "agree": 5,
+   "n": 5,
+   "supported": true
+  }
+ }
+}

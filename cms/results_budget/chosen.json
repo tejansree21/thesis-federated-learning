@@ -1,0 +1,50 @@
+{
+ "A|fedavg": {
+  "lr": 0.3,
+  "rounds": 100,
+  "val_macro_rmse": 0.29033544932026617,
+  "n_candidates": 12
+ },
+ "A|fedper": {
+  "lr": 0.03,
+  "rounds": 300,
+  "val_macro_rmse": 0.2491123395215269,
+  "n_candidates": 10
+ },
+ "A|scaffold": {
+  "lr": 0.01,
+  "rounds": 300,
+  "val_macro_rmse": 0.29071929931222085,
+  "n_candidates": 9
+ },
+ "A|centralised": {
+  "lr": 0.01,
+  "rounds": null,
+  "val_macro_rmse": 0.29063676684900797,
+  "n_candidates": 4
+ },
+ "B|fedavg": {
+  "lr": 0.1,
+  "rounds": 300,
+  "val_macro_rmse": 0.2433963725525338,
+  "n_candidates": 10
+ },
+ "B|fedper": {
+  "lr": 0.03,
+  "rounds": 300,
+  "val_macro_rmse": 0.18472185172723,
+  "n_candidates": 10
+ },
+ "B|scaffold": {
+  "lr": 0.01,
+  "rounds": 300,
+  "val_macro_rmse": 0.24094189382342873,
+  "n_candidates": 6
+ },
+ "B|centralised": {
+  "lr": 0.01,
+  "rounds": null,
+  "val_macro_rmse": 0.24305336282960377,
+  "n_candidates": 4
+ }
+}

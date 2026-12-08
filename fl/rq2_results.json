@@ -1,0 +1,776 @@
+{
+  "summary": {
+    "n_patients": 51,
+    "n_valid_centralized": 51,
+    "mean_iou_centralized": 0.002431291256757435,
+    "n_valid_federated": 51,
+    "mean_iou_federated": 0.057666637724208644
+  },
+  "per_patient": [
+    {
+      "patient": "BraTS-SSA-00009-000",
+      "slice": 37,
+      "lesion_pixels_224": 1996,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.983747661113739,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00018-000",
+      "slice": 84,
+      "lesion_pixels_224": 486,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9987473487854004,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00040-000",
+      "slice": 82,
+      "lesion_pixels_224": 6263,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999614953994751,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9843228459358215,
+        "iou": 0.05553214797337153
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00045-000",
+      "slice": 96,
+      "lesion_pixels_224": 5442,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999983310699463,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.7091992497444153,
+        "iou": 0.1659346545259775
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00062-000",
+      "slice": 88,
+      "lesion_pixels_224": 2207,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9995518326759338,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00073-000",
+      "slice": 75,
+      "lesion_pixels_224": 2328,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999995231628418,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9992755055427551,
+        "iou": 0.15276058430304532
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00089-000",
+      "slice": 74,
+      "lesion_pixels_224": 6233,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999998807907104,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9961910247802734,
+        "iou": 0.060665362035225046
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00091-000",
+      "slice": 99,
+      "lesion_pixels_224": 3891,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9929903745651245,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "meningioma",
+        "pred_conf": 0.7974348664283752,
+        "iou": 0.3345909792488424
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00105-000",
+      "slice": 32,
+      "lesion_pixels_224": 1869,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9744880795478821,
+        "iou": 0.02579582875960483
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00106-000",
+      "slice": 64,
+      "lesion_pixels_224": 5366,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9992424249649048,
+        "iou": 0.04042656325739215
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00108-000",
+      "slice": 70,
+      "lesion_pixels_224": 4119,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9872897267341614,
+        "iou": 0.018545994065281898
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00111-000",
+      "slice": 114,
+      "lesion_pixels_224": 2357,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9035922288894653,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00114-000",
+      "slice": 84,
+      "lesion_pixels_224": 9702,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999998807907104,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9868069291114807,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00123-000",
+      "slice": 87,
+      "lesion_pixels_224": 7993,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.013118702072374675
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.5694671273231506,
+        "iou": 0.003641386238071321
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00124-000",
+      "slice": 31,
+      "lesion_pixels_224": 5862,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9997288584709167,
+        "iou": 0.011212696222183889
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00128-000",
+      "slice": 49,
+      "lesion_pixels_224": 3478,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999886751174927,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9391289949417114,
+        "iou": 0.03496503496503497
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00147-000",
+      "slice": 29,
+      "lesion_pixels_224": 2082,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999996423721313,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "meningioma",
+        "pred_conf": 0.5090033411979675,
+        "iou": 0.1544219573052398
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00149-000",
+      "slice": 43,
+      "lesion_pixels_224": 1957,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "notumor",
+        "pred_conf": 0.5227408409118652,
+        "iou": 0.2795031055900621
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00151-000",
+      "slice": 26,
+      "lesion_pixels_224": 1541,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "meningioma",
+        "pred_conf": 0.6764816641807556,
+        "iou": 0.10624551328068917
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00153-000",
+      "slice": 97,
+      "lesion_pixels_224": 10574,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.953672468662262,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.8762998580932617,
+        "iou": 0.000993988734794339
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00156-000",
+      "slice": 68,
+      "lesion_pixels_224": 4906,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9838805794715881,
+        "iou": 0.042720510095642934
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00164-000",
+      "slice": 84,
+      "lesion_pixels_224": 7637,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999995231628418,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9670966267585754,
+        "iou": 0.09734894748185934
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00165-000",
+      "slice": 70,
+      "lesion_pixels_224": 5027,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999998807907104,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.993141233921051,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00166-000",
+      "slice": 36,
+      "lesion_pixels_224": 1826,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9208496809005737,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00168-000",
+      "slice": 32,
+      "lesion_pixels_224": 2467,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999997615814209,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.4978031814098358,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00170-000",
+      "slice": 94,
+      "lesion_pixels_224": 5372,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "meningioma",
+        "pred_conf": 0.9323087930679321,
+        "iou": 0.26310839407477077
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00177-000",
+      "slice": 97,
+      "lesion_pixels_224": 3162,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9890791773796082,
+        "iou": 0.1706775268419104
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00181-000",
+      "slice": 35,
+      "lesion_pixels_224": 6006,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.990948498249054,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00182-000",
+      "slice": 108,
+      "lesion_pixels_224": 4711,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.008455528202932676
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9533020257949829,
+        "iou": 0.09151992585727525
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00183-000",
+      "slice": 103,
+      "lesion_pixels_224": 8821,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999980926513672,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.961274266242981,
+        "iou": 0.02213209733487833
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00185-000",
+      "slice": 100,
+      "lesion_pixels_224": 3828,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999990463256836,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9865178465843201,
+        "iou": 0.14834258287085647
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00186-000",
+      "slice": 81,
+      "lesion_pixels_224": 2382,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9977185726165771,
+        "iou": 0.00041999160016799666
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00187-000",
+      "slice": 108,
+      "lesion_pixels_224": 5035,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 9.931472837421789e-05
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.5538913011550903,
+        "iou": 0.005592170960655083
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00190-000",
+      "slice": 82,
+      "lesion_pixels_224": 6203,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0025860675610150314
+      },
+      "federated_fedprox": {
+        "pred_class": "meningioma",
+        "pred_conf": 0.761349081993103,
+        "iou": 0.06791770680898683
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00191-000",
+      "slice": 66,
+      "lesion_pixels_224": 2644,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999996423721313,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "meningioma",
+        "pred_conf": 0.608052134513855,
+        "iou": 0.4858106209609441
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00193-000",
+      "slice": 50,
+      "lesion_pixels_224": 1906,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999998807907104,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9724472165107727,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00196-000",
+      "slice": 57,
+      "lesion_pixels_224": 1547,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9655447006225586,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00197-000",
+      "slice": 35,
+      "lesion_pixels_224": 6529,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9551065564155579,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00200-000",
+      "slice": 60,
+      "lesion_pixels_224": 6005,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999958276748657,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.8534530401229858,
+        "iou": 0.02021746517159361
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00201-000",
+      "slice": 65,
+      "lesion_pixels_224": 2248,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999967813491821,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9349722862243652,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00203-000",
+      "slice": 107,
+      "lesion_pixels_224": 5725,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.026261539840458904
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.964123010635376,
+        "iou": 0.029768864106484397
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00204-000",
+      "slice": 92,
+      "lesion_pixels_224": 2608,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999996423721313,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9980607628822327,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00205-000",
+      "slice": 96,
+      "lesion_pixels_224": 7439,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999998807907104,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9937740564346313,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00208-000",
+      "slice": 44,
+      "lesion_pixels_224": 1267,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9995874762535095,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9842809438705444,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00209-000",
+      "slice": 30,
+      "lesion_pixels_224": 7342,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9975540041923523,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00211-000",
+      "slice": 73,
+      "lesion_pixels_224": 2304,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.016097023153252482
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9976717829704285,
+        "iou": 0.010304757728568297
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00216-000",
+      "slice": 81,
+      "lesion_pixels_224": 5822,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999998807907104,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9508717060089111,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00222-000",
+      "slice": 83,
+      "lesion_pixels_224": 5139,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9994058609008789,
+        "iou": 0.002536090518923137
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00224-000",
+      "slice": 101,
+      "lesion_pixels_224": 6361,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9999994039535522,
+        "iou": 0.0034705789556712416
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9972041845321655,
+        "iou": 0.03734507501630789
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00229-000",
+      "slice": 67,
+      "lesion_pixels_224": 3392,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 1.0,
+        "iou": 0.05390709958054995
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9922016859054565,
+        "iou": 0.0
+      }
+    },
+    {
+      "patient": "BraTS-SSA-00231-000",
+      "slice": 57,
+      "lesion_pixels_224": 900,
+      "centralized_v5": {
+        "pred_class": "glioma",
+        "pred_conf": 0.999996542930603,
+        "iou": 0.0
+      },
+      "federated_fedprox": {
+        "pred_class": "glioma",
+        "pred_conf": 0.9703527092933655,
+        "iou": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"fs": "B", "method": "centralised", "lr": 0.03, "val_macro_rmse": {"60ep": 0.24476971666805247}, "seconds": 25.64126682281494}

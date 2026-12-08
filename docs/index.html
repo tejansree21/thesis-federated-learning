@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Explainable Federated Learning for Multi-Cancer Detection: artefact dashboards</title>
+<style>
+body{font:16px/1.55 system-ui,Segoe UI,Arial,sans-serif;max-width:46rem;margin:2.5rem auto;padding:0 1rem;color:#14212b}
+h1{font-size:1.5rem;line-height:1.25}h2{font-size:1.1rem;margin-top:2rem}a{color:#0b6e7f}
+.card{border:1px solid #d5dde3;border-radius:8px;padding:1rem 1.2rem;margin:1rem 0;background:#f6f9fb}
+.small{font-size:.9rem;color:#4a5b68}
+</style></head><body>
+<h1>Explainable Federated Learning for Multi-Cancer Detection: A Cross-Modality Medical Imaging Framework</h1>
+<p class="small">MSc in Artificial Intelligence, National College of Ireland. Student 24318116. Supervisor: Anderson Simiscuka. These two pages accompany the research report and the Configuration Manual.</p>
+
+<div class="card"><h2 style="margin-top:0"><a href="replay_dashboard.html">Replay dashboard: the brain-MRI experiments</a></h2>
+<p>A replay of the logged runs: six mechanisms, three seeds, 15 rounds, eight hospital clients. Choose a mechanism, press Play, and watch each hospital's share of the aggregate and its local loss. Other tabs show the SCAFFOLD divergence, the confound-aware weights, the RQ1 AUCs and the privacy sweep.</p>
+<p class="small">Nothing is trained when the page opens, and it needs no network. The coordination-agent panel replays a policy on the real client sizes and is labelled as simulated on the page.</p></div>
+
+<div class="card"><h2 style="margin-top:0"><a href="cms_example.html">CMS dashboard: an exported fedplug workbench verdict</a></h2>
+<p>The verdict page that the fedplug workbench writes after a run on the CMS Medicare inpatient-payment example (51 US states as clients). It compares every mechanism with a baseline that needs no training, gives paired differences with 95% intervals, and ends with what not to conclude.</p>
+<p class="small"><strong>What this is.</strong> A static export of one run (fair mode: learning rate and number of rounds tuned for each method on validation rows, 3 seeds). It is an illustration of the tool, not the pre-registered CMS study, whose results are in the report. The workbench itself is a Python application that runs on your own machine from the artefact; it cannot run on a static page.</p></div>
+
+<h2>Artefact</h2>
+<p>Code, result files, pinned requirements and instructions: <a href="https://github.com/tejansree21/thesis-federated-learning">github.com/tejansree21/thesis-federated-learning</a>. The Configuration Manual explains how to reproduce each number and how to start the workbench.</p>
+</body></html>

@@ -1,0 +1,3 @@
+@echo off
+rem Resume the exploratory budget check (finished task files in results_budget are skipped). Safe to run any time.
+powershell -NoProfile -Command "if (-not (Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -match 'budget_check.py' -and $_.CommandLine -notmatch 'Get-CimInstance' })) { Start-Process -WindowStyle Hidden -FilePath 'C:\Users\tejan\ra-train\venv\Scripts\python.exe' -ArgumentList '-W','ignore','\"D:\from desktop\thesis-federated-learning\cms\budget_check.py\"','all' -WorkingDirectory 'D:\from desktop\thesis-federated-learning' -RedirectStandardOutput 'D:\from desktop\thesis-federated-learning\cms\budget_check.log' -RedirectStandardError 'D:\from desktop\thesis-federated-learning\cms\budget_check.err' } else { 'already running' }"

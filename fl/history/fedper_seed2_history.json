@@ -1,0 +1,797 @@
+[
+  {
+    "round": 1,
+    "eval": {
+      "loss": null,
+      "accuracy": 0.4831369107321966,
+      "n": 1994,
+      "per_client_accuracy": {
+        "kaggle_nickparvar": 0.5145436308926781,
+        "kaggle_sartaj_br35h": 0.5115346038114343,
+        "cheng_figshare": 0.49047141424272817,
+        "utsw_glioma": 0.46489468405215645,
+        "openneuro_eu_gbm": 0.458876629889669,
+        "upenn_gbm_train": 0.4638916750250752,
+        "remind_glioma": 0.4674022066198596,
+        "aomic_notumor": 0.4934804413239719
+      }
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 0.21092924011733244
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 0.2281429837036332
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 0.26884678843787607
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 0.0020369683529731088
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.010018826483366482
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 0.005557347042837599
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.054297338369906356
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 0.007891902556730643
+      }
+    ],
+    "elapsed_sec": 1039.0894222259521
+  },
+  {
+    "round": 2,
+    "eval": {
+      "loss": null,
+      "accuracy": 0.6957748244734203,
+      "n": 1994,
+      "per_client_accuracy": {
+        "kaggle_nickparvar": 0.7321965897693079,
+        "kaggle_sartaj_br35h": 0.730692076228686,
+        "cheng_figshare": 0.7116349047141425,
+        "utsw_glioma": 0.6710130391173521,
+        "openneuro_eu_gbm": 0.6629889669007021,
+        "upenn_gbm_train": 0.6720160481444333,
+        "remind_glioma": 0.6795386158475426,
+        "aomic_notumor": 0.7061183550651956
+      }
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 0.10857656983555192
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 0.10809615718507898
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 0.1548102245533862
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 0.001655973096023685
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.008401810760587157
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 0.002046535838404553
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.035550092180983484
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 8.478974380953238e-05
+      }
+    ],
+    "elapsed_sec": 1038.1311628818512
+  },
+  {
+    "round": 3,
+    "eval": {
+      "loss": null,
+      "accuracy": 0.771815446339017,
+      "n": 1994,
+      "per_client_accuracy": {
+        "kaggle_nickparvar": 0.79839518555667,
+        "kaggle_sartaj_br35h": 0.7978936810431294,
+        "cheng_figshare": 0.7773319959879639,
+        "utsw_glioma": 0.7507522567703109,
+        "openneuro_eu_gbm": 0.7472417251755266,
+        "upenn_gbm_train": 0.7537612838515546,
+        "remind_glioma": 0.7627883650952858,
+        "aomic_notumor": 0.7863590772316951
+      }
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 0.07413817564194461
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 0.06897569571735622
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 0.1067047304312848
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 0.0015060139238477928
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.0069481440171610545
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 0.0009429851237856593
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.012103734180300307
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 1.1171227201851044e-05
+      }
+    ],
+    "elapsed_sec": 1036.6980068683624
+  },
+  {
+    "round": 4,
+    "eval": {
+      "loss": null,
+      "accuracy": 0.8096163490471414,
+      "n": 1994,
+      "per_client_accuracy": {
+        "kaggle_nickparvar": 0.8365095285857572,
+        "kaggle_sartaj_br35h": 0.8365095285857572,
+        "cheng_figshare": 0.8114343029087262,
+        "utsw_glioma": 0.7953861584754263,
+        "openneuro_eu_gbm": 0.7848545636910732,
+        "upenn_gbm_train": 0.7923771313941825,
+        "remind_glioma": 0.7963891675025075,
+        "aomic_notumor": 0.8234704112337011
+      }
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 0.057353834768793285
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 0.05082400090558904
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 0.11299063483566436
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 0.0003743649592212358
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.005265449570426659
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 0.00027546702724063406
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.005803862082132127
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 2.2180410436762623e-06
+      }
+    ],
+    "elapsed_sec": 1034.5133562088013
+  },
+  {
+    "round": 5,
+    "eval": {
+      "loss": null,
+      "accuracy": 0.8471038114343029,
+      "n": 1994,
+      "per_client_accuracy": {
+        "kaggle_nickparvar": 0.8686058174523571,
+        "kaggle_sartaj_br35h": 0.8696088264794383,
+        "cheng_figshare": 0.8430290872617854,
+        "utsw_glioma": 0.8340020060180542,
+        "openneuro_eu_gbm": 0.8299899699097292,
+        "upenn_gbm_train": 0.8350050150451354,
+        "remind_glioma": 0.8345035105315948,
+        "aomic_notumor": 0.8620862587763289
+      }
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 0.049602945956385064
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 0.030897157520579137
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 0.08656738224341591
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 0.0002837154137183624
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.004090015260448797
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 0.0003466075046626808
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.00518471145926469
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 6.297479700976839e-07
+      }
+    ],
+    "elapsed_sec": 1038.1978447437286
+  },
+  {
+    "round": 6,
+    "eval": {
+      "loss": null,
+      "accuracy": 0.8502382146439318,
+      "n": 1994,
+      "per_client_accuracy": {
+        "kaggle_nickparvar": 0.8736208625877633,
+        "kaggle_sartaj_br35h": 0.872617853560682,
+        "cheng_figshare": 0.8380140421263791,
+        "utsw_glioma": 0.8370110330992979,
+        "openneuro_eu_gbm": 0.8269809428284854,
+        "upenn_gbm_train": 0.8350050150451354,
+        "remind_glioma": 0.847542627883651,
+        "aomic_notumor": 0.8711133400200601
+      }
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 0.04175353036272874
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 0.019290119167416034
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 0.0797490181637077
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 2.118467532052286e-05
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.007806035133830932
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 5.118696026458414e-05
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.0056650111820886195
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 4.232733090798516e-06
+      }
+    ],
+    "elapsed_sec": 1033.8952479362488
+  },
+  {
+    "round": 7,
+    "eval": {
+      "loss": null,
+      "accuracy": 0.882710631895687,
+      "n": 1994,
+      "per_client_accuracy": {
+        "kaggle_nickparvar": 0.9037111334002006,
+        "kaggle_sartaj_br35h": 0.9047141424272819,
+        "cheng_figshare": 0.8846539618856569,
+        "utsw_glioma": 0.8625877632898696,
+        "openneuro_eu_gbm": 0.8615847542627884,
+        "upenn_gbm_train": 0.8686058174523571,
+        "remind_glioma": 0.8741223671013039,
+        "aomic_notumor": 0.9017051153460381
+      }
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 0.03824639316911943
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 0.020337693105500813
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 0.07218011082106925
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 5.807530215100651e-05
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.007434190400924575
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 1.8860219047013064e-05
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.0018522923837025473
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 8.467551546662846e-08
+      }
+    ],
+    "elapsed_sec": 1038.1331052780151
+  },
+  {
+    "round": 8,
+    "eval": {
+      "loss": null,
+      "accuracy": 0.8810180541624875,
+      "n": 1994,
+      "per_client_accuracy": {
+        "kaggle_nickparvar": 0.9067201604814443,
+        "kaggle_sartaj_br35h": 0.9067201604814443,
+        "cheng_figshare": 0.866098294884654,
+        "utsw_glioma": 0.8605817452357071,
+        "openneuro_eu_gbm": 0.8585757271815446,
+        "upenn_gbm_train": 0.8665997993981945,
+        "remind_glioma": 0.8771313941825476,
+        "aomic_notumor": 0.905717151454363
+      }
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 0.03154373846410461
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 0.0196366132773768
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 0.0580558743154311
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 0.00021795946831171045
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.02032122589395628
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 0.0033838799216036634
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.0010720227746787714
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 6.727205450732809e-09
+      }
+    ],
+    "elapsed_sec": 1038.9403116703033
+  },
+  {
+    "round": 9,
+    "eval": {
+      "loss": null,
+      "accuracy": 0.8828360080240722,
+      "n": 1994,
+      "per_client_accuracy": {
+        "kaggle_nickparvar": 0.9072216649949849,
+        "kaggle_sartaj_br35h": 0.9082246740220662,
+        "cheng_figshare": 0.8771313941825476,
+        "utsw_glioma": 0.8605817452357071,
+        "openneuro_eu_gbm": 0.8620862587763289,
+        "upenn_gbm_train": 0.8681043129388164,
+        "remind_glioma": 0.8736208625877633,
+        "aomic_notumor": 0.905717151454363
+      }
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 0.026613316686267072
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 0.018067644905370578
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 0.050184261134105596
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 5.3197401488716075e-06
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.007822297875411277
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 3.30872479997129e-06
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.0017868628983279677
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 7.956911918993294e-09
+      }
+    ],
+    "elapsed_sec": 1039.5577142238617
+  },
+  {
+    "round": 10,
+    "eval": {
+      "loss": null,
+      "accuracy": 0.889982447342026,
+      "n": 1994,
+      "per_client_accuracy": {
+        "kaggle_nickparvar": 0.9162487462387161,
+        "kaggle_sartaj_br35h": 0.9187562688064193,
+        "cheng_figshare": 0.8721163490471414,
+        "utsw_glioma": 0.8706118355065195,
+        "openneuro_eu_gbm": 0.8686058174523571,
+        "upenn_gbm_train": 0.8741223671013039,
+        "remind_glioma": 0.8816449348044132,
+        "aomic_notumor": 0.917753259779338
+      }
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 0.025851610418710827
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 0.01675358126374641
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 0.04995013224052619
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 4.496591442271004e-07
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.007669372373721211
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 0.0006049678925063399
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.0003669246616819777
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 7.932710510047375e-09
+      }
+    ],
+    "elapsed_sec": 1036.8880071640015
+  },
+  {
+    "round": 11,
+    "eval": {
+      "loss": null,
+      "accuracy": 0.9022693079237714,
+      "n": 1994,
+      "per_client_accuracy": {
+        "kaggle_nickparvar": 0.9227683049147443,
+        "kaggle_sartaj_br35h": 0.9252758274824473,
+        "cheng_figshare": 0.8871614844533601,
+        "utsw_glioma": 0.8861584754262788,
+        "openneuro_eu_gbm": 0.8851554663991976,
+        "upenn_gbm_train": 0.8896690070210632,
+        "remind_glioma": 0.8946840521564694,
+        "aomic_notumor": 0.9272818455366099
+      }
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 0.019605070528206228
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 0.015505833709637736
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 0.056674866606314295
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 5.5948291971635136e-08
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.010578744332268084
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 1.1994660063668806e-05
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.00013044605688428135
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 4.243688528953161e-09
+      }
+    ],
+    "elapsed_sec": 1040.9605677127838
+  },
+  {
+    "round": 12,
+    "eval": {
+      "loss": null,
+      "accuracy": 0.9106695085255767,
+      "n": 1994,
+      "per_client_accuracy": {
+        "kaggle_nickparvar": 0.9368104312938816,
+        "kaggle_sartaj_br35h": 0.9373119358074222,
+        "cheng_figshare": 0.8966900702106319,
+        "utsw_glioma": 0.892678034102307,
+        "openneuro_eu_gbm": 0.8906720160481444,
+        "upenn_gbm_train": 0.8941825476429288,
+        "remind_glioma": 0.9007021063189569,
+        "aomic_notumor": 0.936308926780341
+      }
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 0.019633643829518724
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 0.015373587003701797
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 0.041470374146296375
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 4.7058544819055937e-07
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.005902749591385793
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 3.286243115608825e-06
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.0010989596200232654
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 1.0850180529662636e-08
+      }
+    ],
+    "elapsed_sec": 1040.4055440425873
+  },
+  {
+    "round": 13,
+    "eval": {
+      "loss": null,
+      "accuracy": 0.8970035105315948,
+      "n": 1994,
+      "per_client_accuracy": {
+        "kaggle_nickparvar": 0.925777331995988,
+        "kaggle_sartaj_br35h": 0.9227683049147443,
+        "cheng_figshare": 0.8490471414242728,
+        "utsw_glioma": 0.8851554663991976,
+        "openneuro_eu_gbm": 0.8831494483450351,
+        "upenn_gbm_train": 0.8881644934804414,
+        "remind_glioma": 0.8936810431293881,
+        "aomic_notumor": 0.928284854563691
+      }
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 0.020793005871009178
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 0.009083964583541713
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 0.0470584336323139
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 9.278037208117495e-09
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.009441094807783657
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 1.4582731587531492e-06
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.00024708714648369323
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 1.1814829848016046e-09
+      }
+    ],
+    "elapsed_sec": 1038.1521553993225
+  },
+  {
+    "round": 14,
+    "eval": {
+      "loss": null,
+      "accuracy": 0.9297893681043129,
+      "n": 1994,
+      "per_client_accuracy": {
+        "kaggle_nickparvar": 0.9423269809428285,
+        "kaggle_sartaj_br35h": 0.9423269809428285,
+        "cheng_figshare": 0.9037111334002006,
+        "utsw_glioma": 0.9237713139418254,
+        "openneuro_eu_gbm": 0.9222668004012036,
+        "upenn_gbm_train": 0.9297893681043129,
+        "remind_glioma": 0.9302908726178536,
+        "aomic_notumor": 0.9438314944834504
+      }
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 0.01895371246826208
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 0.010513668080741237
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 0.041207447794578106
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 3.2332684504597353e-09
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.00871717334985324
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 8.671289573802105e-06
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 6.416838399042613e-05
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 2.8693093208852526e-09
+      }
+    ],
+    "elapsed_sec": 1042.336659193039
+  },
+  {
+    "round": 15,
+    "eval": {
+      "loss": null,
+      "accuracy": 0.931105817452357,
+      "n": 1994,
+      "per_client_accuracy": {
+        "kaggle_nickparvar": 0.9398194583751254,
+        "kaggle_sartaj_br35h": 0.9418254764292878,
+        "cheng_figshare": 0.905717151454363,
+        "utsw_glioma": 0.9237713139418254,
+        "openneuro_eu_gbm": 0.928284854563691,
+        "upenn_gbm_train": 0.9297893681043129,
+        "remind_glioma": 0.9348044132397192,
+        "aomic_notumor": 0.9448345035105316
+      }
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 0.02432164174436853
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 0.013973903565248873
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 0.03148007165262602
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 2.1648848952498347e-09
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 0.01462052851352113
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 0.0002481184586278535
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 0.00017628223577226265
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 2.456904572346564e-08
+      }
+    ],
+    "elapsed_sec": 1139.4320290088654
+  }
+]

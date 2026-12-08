@@ -1,0 +1,8 @@
+__pycache__
+*.pyc
+*.log
+run_local.py
+test_live.py
+assemble_dashboard.py
+dashboard_body.html
+dashboard_live.js

@@ -1,0 +1,1 @@
+{"fs": "B", "method": "fedavg", "lr": 0.3, "val_macro_rmse": {"30": 0.2526871743315214, "100": null, "300": null}, "seconds": 51.351622343063354}

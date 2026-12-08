@@ -1,0 +1,155 @@
+[
+  {
+    "round": 1,
+    "eval": {
+      "loss": 2.0725800718443326,
+      "accuracy": 0.4227683049147442,
+      "n": 1994
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 2.0843281260223736,
+        "epsilon_spent": 1.727232890880256
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 1.7357787106814728,
+        "epsilon_spent": 1.7430729700134868
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 2.4646858022498535,
+        "epsilon_spent": 1.7620613443366617
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 0.7134158125400777,
+        "epsilon_spent": 1.7311674879882715
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 2.7502230005678925,
+        "epsilon_spent": 1.7746647385230532
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 3.9269355889741213,
+        "epsilon_spent": 1.777531004506091
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 3.1388362663379614,
+        "epsilon_spent": 1.8192922705164365
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 0.3535848129711254,
+        "epsilon_spent": 1.7252761806452055
+      }
+    ],
+    "elapsed_sec": 4355.929314613342
+  },
+  {
+    "round": 2,
+    "eval": {
+      "loss": 1.9252168423194465,
+      "accuracy": 0.4182547642928786,
+      "n": 1994
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 1.8942708305052622,
+        "epsilon_spent": 2.0066662382689753
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 1.632630291429041,
+        "epsilon_spent": 2.0296756138012455
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 2.1561322164434924,
+        "epsilon_spent": 2.06184843560072
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 0.37276044313601875,
+        "epsilon_spent": 2.013331497582456
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 1.9164525139535593,
+        "epsilon_spent": 2.0837796720305413
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 3.090877347949585,
+        "epsilon_spent": 2.0893798273799007
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 2.404166485700342,
+        "epsilon_spent": 2.290398467270422
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 0.1955423803343354,
+        "epsilon_spent": 2.0037792365974836
+      }
+    ],
+    "elapsed_sec": 7551.6166434288025
+  },
+  {
+    "round": 3,
+    "eval": {
+      "loss": 1.8124631277417227,
+      "accuracy": 0.4182547642928786,
+      "n": 1994
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 1.7529190143587603,
+        "epsilon_spent": 2.2052983441517173
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 1.4657037922566436,
+        "epsilon_spent": 2.2372619576109716
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 1.9178160476279327,
+        "epsilon_spent": 2.285073272340287
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 0.20969171594009003,
+        "epsilon_spent": 2.2156271367241462
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 1.431875038898377,
+        "epsilon_spent": 2.3173618316281135
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 2.5028793467243364,
+        "epsilon_spent": 2.3259478793029054
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 1.97587998903973,
+        "epsilon_spent": 2.6688312329447506
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 0.15133111964933346,
+        "epsilon_spent": 2.201159797900459
+      }
+    ],
+    "elapsed_sec": 5624.262753486633
+  }
+]

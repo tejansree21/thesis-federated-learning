@@ -1,0 +1,3 @@
+@echo off
+rem Resume the CMS study wherever it stopped (one result file per feature set and seed; finished ones are skipped). Safe to run any time.
+powershell -NoProfile -Command "if (-not (Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -match 'run_cms.py' -and $_.CommandLine -notmatch 'Get-CimInstance' })) { Start-Process -WindowStyle Hidden -FilePath 'C:\Users\tejan\ra-train\venv\Scripts\python.exe' -ArgumentList '-W','ignore','\"D:\from desktop\thesis-federated-learning\cms\run_cms.py\"' -WorkingDirectory 'D:\from desktop\thesis-federated-learning' -RedirectStandardOutput 'D:\from desktop\thesis-federated-learning\cms\run_cms.log' -RedirectStandardError 'D:\from desktop\thesis-federated-learning\cms\run_cms.err' } else { 'already running' }"

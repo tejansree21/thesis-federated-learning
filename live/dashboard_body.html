@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Federated Learning Live</title>
+<style>
+/*__CSS__*/
+@keyframes flowDown { to { stroke-dashoffset: -16; } }
+@keyframes flowUp { to { stroke-dashoffset: 16; } }
+@keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.14); } }
+.edge.down { stroke-dasharray: 6 10; animation: flowDown .55s linear infinite; }
+.edge.up { stroke-dasharray: 6 10; animation: flowUp .55s linear infinite; }
+.node.training { animation: pulse .7s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.node.skipped { stroke-dasharray: 4 3; opacity: .55; }
+.node.dropped { stroke: var(--crit); stroke-width: 3; }
+.banner { border: 1px solid var(--axis); border-left: 4px solid var(--s7); border-radius: 8px; padding: 10px 12px; margin-top: 14px;
+  color: var(--ink2); font-size: 13.5px; background: var(--surface); }
+.status { font-weight: 600; color: var(--ink); }
+input[type=number] { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--axis); border-radius: 8px; padding: 6px 8px; width: 78px; min-height: 36px; }
+#log { font: 12px/1.45 ui-monospace, Consolas, monospace; color: var(--ink2); max-height: 190px; overflow: auto; white-space: pre-wrap; margin: 0; }
+button.primary { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+button:disabled { opacity: .45; cursor: not-allowed; }
+.ph { display: inline-block; padding: 0 8px; border-radius: 999px; border: 1px solid var(--axis); font-size: 12px; color: var(--ink2); }
+.ph.training { border-color: var(--s4); color: var(--ink); } .ph.uploaded { border-color: var(--s3); color: var(--ink); }
+.ph.broadcast, .ph.received { border-color: var(--s1); color: var(--ink); } .ph.dropped { border-color: var(--crit); color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>Federated learning, live</h1>
+    <p class="sub">Eight hospital containers and one server, talking over a real network. Each hospital trains on data that exists only inside its own container;
+      only model parameters travel. Pick mechanisms, press start, and watch the rounds.</p>
+  </div>
+  <button id="themeBtn" type="button" aria-label="Switch colour theme">Theme: auto</button>
+</header>
+<div class="banner"><b>Stand-in model.</b> The hospitals mirror the thesis partition (who holds which classes, relative sizes, one confounded scanner),
+  but the images are 12×12 synthetic blobs and the model is a small 144-32-4 network, so a round takes a moment instead of 19 minutes.
+  Accuracies here are not BiomedCLIP's and are not expected to match the thesis; the point is how each mechanism <i>behaves</i> on a non-IID split.</div>
+
+<section class="card" id="ctlSec" aria-labelledby="ctlH">
+  <h2 id="ctlH">Control</h2>
+  <p class="lede"><span class="status" id="statusTxt">Connecting…</span></p>
+  <div class="toolbar"><div class="seg" id="mechBtns" role="group" aria-label="Mechanisms to run (select several)"></div></div>
+  <div class="toolbar">
+    <label>Rounds <input id="inRounds" type="number" min="1" max="60" value="15"></label>
+    <label>Local epochs <input id="inEpochs" type="number" min="1" max="10" value="2"></label>
+    <label>Learning rate <input id="inLr" type="number" min="0.001" max="2" step="0.01" value="0.05"></label>
+    <label>Pause between rounds (ms) <input id="inDelay" type="number" min="0" max="5000" step="100" value="600"></label>
+    <label>Agent participation <input id="inPart" type="number" min="0.25" max="1" step="0.25" value="1"></label>
+  </div>
+  <div class="toolbar">
+    <button id="startBtn" class="primary" type="button">▶ Run selected</button>
+    <button id="allBtn" type="button">Run all 7</button>
+    <button id="stopBtn" type="button">■ Stop</button>
+    <button id="resetBtn" type="button">Clear results</button>
+  </div>
+  <p class="note">Try a learning rate of 0.5 or 1.0 on SCAFFOLD and FedAvg: in a test here FedAvg stayed near 94% while SCAFFOLD became unstable (about 74% at 0.5 with large swings from round to round, about 26% at 1.0).</p>
+</section>
+
+<section class="card" id="netSec" aria-labelledby="netH">
+  <h2 id="netH">The federation</h2>
+  <p class="lede">Moving dashes: the server sending the global model down, or a hospital sending its update up. A pulsing node is training. Line thickness = that hospital's share of the last aggregate.</p>
+  <div class="row">
+    <div class="col" style="flex-basis:520px"><svg id="net" viewBox="0 0 640 430" role="img" aria-label="Server and eight hospitals"></svg>
+      <div class="legend" id="netLegend"></div></div>
+    <div class="col">
+      <div class="stat" id="kpis"></div>
+      <table id="tbl"><thead></thead><tbody></tbody></table>
+      <p class="note" id="ledger"></p>
+    </div>
+  </div>
+</section>
+
+<section class="card" id="accSec" aria-labelledby="accH">
+  <h2 id="accH">Global model accuracy, round by round</h2>
+  <p class="lede">Server's held-out test set (800 balanced images). FedPer is the average of each hospital's own personalised model, a different metric.</p>
+  <div id="accChart"></div><div class="legend" id="accLegend"></div>
+  <details><summary>Data table</summary><div id="accTable"></div></details>
+</section>
+
+<section class="card" id="logSec" aria-labelledby="logH">
+  <h2 id="logH">Server log</h2>
+  <pre id="log"></pre>
+</section>
+</div>
+<div id="tip" role="tooltip"></div>
+<script>
+/*__HELPERS__*/
+/*__LIVE__*/
+</script>
+</body>
+</html>

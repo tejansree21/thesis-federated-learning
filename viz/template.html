@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Federated Learning Replay</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f7; --surface: #fcfcfb; --ink: #0b0b0b; --ink2: #52514e; --muted: #898781;
+  --grid: #e1e0d9; --axis: #c3c2b7; --border: rgba(11,11,11,.10); --good-text: #006300;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100; --s5: #e87ba4; --s6: #008300; --s7: #6250d6;
+  --q0: #cde2fb; --q1: #86b6ef; --q2: #3987e5; --q3: #1c5cab; --q4: #0d366b;
+  --crit: #d03b3b; --on-q: #0b0b0b; --on-q-dark: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --page: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink2: #c3c2b7; --muted: #898781;
+    --grid: #2c2c2a; --axis: #383835; --border: rgba(255,255,255,.10); --good-text: #0ca30c;
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181; --s6: #008300; --s7: #9085e9;
+    --q0: #184f95; --q1: #256abf; --q2: #3987e5; --q3: #6da7ec; --q4: #cde2fb;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink2: #c3c2b7; --muted: #898781;
+  --grid: #2c2c2a; --axis: #383835; --border: rgba(255,255,255,.10); --good-text: #0ca30c;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181; --s6: #008300; --s7: #9085e9;
+  --q0: #184f95; --q1: #256abf; --q2: #3987e5; --q3: #6da7ec; --q4: #cde2fb;
+}
+* { box-sizing: border-box; }
+html { background: var(--page); }
+body { margin: 0; color: var(--ink); background: var(--page);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px 64px; }
+header { padding: 28px 0 8px; display: flex; gap: 16px; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; }
+h1 { font-size: 24px; margin: 0 0 4px; font-weight: 650; letter-spacing: -.01em; }
+.sub { color: var(--ink2); margin: 0; max-width: 760px; }
+h2 { font-size: 18px; margin: 0 0 4px; font-weight: 620; }
+.lede { color: var(--ink2); margin: 0 0 14px; max-width: 820px; }
+section.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 18px 16px; margin-top: 16px; }
+.row { display: flex; gap: 18px; flex-wrap: wrap; }
+.col { flex: 1 1 420px; min-width: 0; }
+button, select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--axis); border-radius: 8px;
+  padding: 6px 12px; cursor: pointer; min-height: 36px; }
+button:hover, select:hover { border-color: var(--muted); }
+button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--s1); outline-offset: 2px; }
+button[aria-pressed="true"], button.on { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button { display: inline-flex; align-items: center; gap: 8px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; }
+.toolbar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 10px 0 12px; }
+.toolbar label { color: var(--ink2); font-size: 13px; display: flex; gap: 6px; align-items: center; }
+input[type=range] { accent-color: var(--s1); width: 200px; }
+.pill { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--axis); color: var(--ink2); }
+.pill.sim { border-color: var(--s7); color: var(--ink); }
+.pill.bad { border-color: var(--crit); color: var(--ink); }
+.note { color: var(--ink2); font-size: 13px; }
+svg { display: block; width: 100%; height: auto; }
+svg text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--ink2); }
+.axis text, text.tick { font-size: 11px; fill: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 8px 0 0; font-size: 13px; color: var(--ink2); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 14px; height: 3px; border-radius: 2px; display: inline-block; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--grid); vertical-align: middle; }
+th { color: var(--ink2); font-weight: 560; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.bar { height: 8px; border-radius: 0 4px 4px 0; background: var(--q2); min-width: 1px; }
+.barcell { width: 38%; }
+details { margin-top: 10px; } summary { cursor: pointer; color: var(--ink2); font-size: 13px; }
+#tip { position: fixed; pointer-events: none; z-index: 10; background: var(--surface); color: var(--ink);
+  border: 1px solid var(--axis); border-radius: 8px; padding: 8px 10px; font-size: 12.5px; box-shadow: 0 4px 16px rgba(0,0,0,.18);
+  display: none; max-width: 280px; }
+#tip b { font-weight: 620; } #tip .r { display: flex; justify-content: space-between; gap: 14px; }
+.phases { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0 0; font-size: 12.5px; }
+.phases span { padding: 2px 9px; border-radius: 999px; border: 1px solid var(--axis); color: var(--ink2); }
+.phases span.on { border-color: var(--ink); color: var(--ink); }
+.heat td { text-align: center; font-variant-numeric: tabular-nums; border: 2px solid var(--surface); }
+.heat th { font-size: 12px; }
+.stat { display: flex; gap: 24px; flex-wrap: wrap; margin: 2px 0 8px; }
+.stat div { min-width: 110px; } .stat .v { font-size: 22px; font-weight: 640; color: var(--ink); line-height: 1.2; }
+.stat .k { font-size: 12px; color: var(--ink2); }
+footer { margin-top: 24px; color: var(--ink2); font-size: 13px; }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+@media (max-width: 560px) { h1 { font-size: 20px; } input[type=range] { width: 140px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>Federated learning, replayed</h1>
+    <p class="sub">Eight hospitals train locally and send updates to a server. This page replays the <b>real logged runs</b> of the thesis
+      (six mechanisms, three seeds each, brain-MRI classification) so you can watch what each mechanism does, round by round.
+      Nothing is trained here. The one exception, the agent policy, is a simulation and is labelled as one.</p>
+  </div>
+  <button id="themeBtn" type="button" aria-label="Switch colour theme">Theme: auto</button>
+</header>
+
+<section class="card" id="stage" aria-labelledby="stageH">
+  <h2 id="stageH">The federation, round by round</h2>
+  <p class="lede">Pick a mechanism and press play. Line thickness is the share of the global update each hospital gets that round; the
+    node colour is that hospital's local training loss.</p>
+  <div class="toolbar">
+    <div class="seg" id="mechBtns" role="group" aria-label="Mechanism"></div>
+  </div>
+  <div class="toolbar">
+    <button id="playBtn" type="button">▶ Play</button>
+    <button id="prevBtn" type="button" aria-label="Previous round">◀</button>
+    <button id="nextBtn" type="button" aria-label="Next round">▶|</button>
+    <label>Round <input id="roundSl" type="range" min="1" max="15" value="1" aria-label="Round"> <b id="roundLbl">1</b>/15</label>
+    <label>Seed <select id="seedSel" aria-label="Seed"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label>
+    <label>Speed <select id="speedSel" aria-label="Animation speed"><option value="0.5">slow</option><option value="1" selected>normal</option><option value="2">fast</option></select></label>
+  </div>
+  <div class="phases" id="phases" aria-live="off"><span data-p="0">1 Broadcast global model</span><span data-p="1">2 Local training</span><span data-p="2">3 Upload update</span><span data-p="3">4 Aggregate</span></div>
+  <div class="row" style="margin-top:12px">
+    <div class="col" style="flex-basis:520px">
+      <svg id="net" viewBox="0 0 640 430" role="img" aria-label="Network diagram: a central server and eight hospitals"></svg>
+      <div class="legend" id="netLegend"></div>
+    </div>
+    <div class="col">
+      <div class="stat" id="stage-stat"></div>
+      <p class="note" id="ruleTxt"></p>
+      <table id="clientTbl"><thead></thead><tbody></tbody></table>
+    </div>
+  </div>
+</section>
+
+<section class="card" id="accSec" aria-labelledby="accH">
+  <h2 id="accH">Global model accuracy over 15 rounds</h2>
+  <p class="lede">Test accuracy of the aggregated model after each round (held-out 2D test set, n = 1,994). The dashed marker follows the round above.</p>
+  <div class="toolbar"><label>Show <select id="accMode" aria-label="Which seed"><option value="mean" selected>mean of 3 seeds</option><option value="1">seed 1</option><option value="2">seed 2</option><option value="3">seed 3</option></select></label></div>
+  <div id="accChart"></div><div class="legend" id="accLegend"></div>
+  <p class="note">In the first seed FedProx looked best and FedAvg looked like it drifted. Switch to seeds 2 and 3 and the ranking reverses: the four working mechanisms are statistically tied.</p>
+  <details><summary>Data table</summary><div id="accTable"></div></details>
+</section>
+
+<section class="card" id="scSec" aria-labelledby="scH">
+  <h2 id="scH">SCAFFOLD: how it diverges</h2>
+  <p class="lede">Loss of the global model after each round, log scale. FedAvg (blue) settles; SCAFFOLD (green, one line per seed) grows several-fold per round until it overflows to NaN.</p>
+  <div id="scChart"></div><div class="legend" id="scLegend"></div>
+  <p class="note">Why is only partly known: two causes were diagnosed (AdamW mismatch, momentum amplification). Its round-1 accuracy is already below FedAvg's, so the plain-SGD setting it needs is itself a suspect; FedAvg on that same setting was not run.</p>
+  <details><summary>Data table</summary><div id="scTable"></div></details>
+</section>
+
+<section class="card" id="wSec" aria-labelledby="wH">
+  <h2 id="wH">Who gets a say: aggregation weight by hospital</h2>
+  <p class="lede">Share of the global update each hospital contributes in the selected round and seed (set in the first panel).
+    <span id="wRound" class="pill"></span></p>
+  <div style="overflow-x:auto"><table class="heat" id="heat"></table></div>
+  <p class="note" id="heatKey"></p>
+  <p class="note">FedAvg, FedProx, FedPer and SCAFFOLD give every hospital its image-count share. Adaptive shifts weight by validation accuracy. Confound-aware cuts the three multi-class hospitals to 36–58% of their volume weight, which is the cause of its accuracy cost (next panel).</p>
+</section>
+
+<section class="card" id="cfSec" aria-labelledby="cfH">
+  <h2 id="cfH">Confound-aware: why it costs accuracy</h2>
+  <p class="lede">Weight multiplier applied to each hospital (1.00 = full image-count weight). Single-class hospitals cannot be probed and always get 1.00; the three multi-class hospitals are cut because a probe that guesses well above chance is read as "confounded".</p>
+  <div id="cfBars"></div>
+  <p class="note">A probe that has learned nothing still scores about the majority-class rate (0.25 for the balanced four-class Nickparvar client), so 1 − accuracy can never approach 1.0 for a multi-class hospital. The rule penalises class diversity; it never compared its score with a chance baseline.</p>
+</section>
+
+<section class="card" id="dpSec" aria-labelledby="dpH">
+  <h2 id="dpH">Privacy cost (RQ3)</h2>
+  <p class="lede">Same FedProx training with differential privacy added, three rounds each, one run per setting. Smaller ε means stronger privacy.</p>
+  <div id="dpChart"></div><div class="legend" id="dpLegend"></div>
+  <p class="note">Every private run sits far below the no-privacy run. The order among ε = 1, 3 and 8 is not reliable: one run each, only three rounds.
+    Each hospital runs its own accountant, so the spent ε differs by hospital (the smallest, ReMIND, spends the most). The ε = 8 arm's accountant reads 6.4 after round 1 but 5.9 after round 3, which a cumulative accountant cannot do: it was reset when the run resumed, so its ε is an undercount (open the data table for every round).</p>
+  <details><summary>Data table</summary><div id="dpTable"></div></details>
+</section>
+
+<section class="card" id="agSec" aria-labelledby="agH">
+  <h2 id="agH">Agent-based coordination <span class="pill sim">simulated, never trained</span></h2>
+  <p class="lede">The policy from the thesis proposal: an agent raises the weight of clients under-represented in the recent aggregate, aiming at equal weight per modality group (2D public sources vs 3D-derived sources). Here it is replayed on the real client sizes; no model is involved.</p>
+  <div id="agChart"></div><div class="legend" id="agLegend"></div>
+  <p class="note">On this partition the effect is mild: the 2D share overshoots to about 52.7% around round 6, then settles near 49.5% (from 44.8%), and the class mix of the aggregate barely changes, because the policy is class-blind and the real imbalance here is by class. Any accuracy effect is untested.</p>
+</section>
+
+<section class="card" id="numSec" aria-labelledby="numH">
+  <h2 id="numH">The numbers behind it</h2>
+  <p class="lede">Final-round accuracy per seed, and RQ1 AUC against the centralized model (0.999983). SD is the sample standard deviation over three seeds.</p>
+  <div style="overflow-x:auto"><table id="numTbl"></table></div>
+</section>
+
+<footer>
+  <p><b>What this is.</b> A replay of <code>fl/history/*.json</code> and <code>data/rq1_results_multiseed.json</code>. Aggregation weights are
+    re-derived from logged client sizes, validation accuracies and dampening factors, exactly as the training code computed them. All eight "hospitals" ran sequentially on one
+    machine with public data, so this shows the mechanisms, not a privacy guarantee. FedPer's accuracy is the average of each hospital's personalised model, a different metric from a single global model.</p>
+</footer>
+</div>
+<div id="tip" role="tooltip"></div>
+
+<script>
+const DATA = /*__DATA__*/null;
+
+/* ------------------------------------------------------------------ helpers */
+const $ = (s, el = document) => el.querySelector(s);
+const SVG = "http://www.w3.org/2000/svg";
+const SVG_TAGS = new Set(["svg","g","line","path","circle","rect","text","polygon","title","defs","pattern","tspan"]);
+function el(tag, attrs, ...kids) {
+  const e = SVG_TAGS.has(tag) ? document.createElementNS(SVG, tag) : document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v === null || v === undefined || v === false) continue;
+    if (k === "style" && typeof v === "object") Object.assign(e.style, v);
+    else if (k === "class") e.setAttribute("class", v);
+    else e.setAttribute(k, v === true ? "" : v);
+  }
+  for (const kid of kids.flat()) {
+    if (kid === null || kid === undefined || kid === false) continue;
+    e.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
+  }
+  return e;
+}
+const fmt = (v, d = 1) => v === null || v === undefined ? "NaN" : Number(v).toFixed(d);
+const SLOT = { fedavg: "var(--s1)", fedprox: "var(--s2)", fedper: "var(--s3)", adaptive: "var(--s4)", confound: "var(--s5)", scaffold: "var(--s6)", agent: "var(--s7)" };
+const MECH = Object.fromEntries(DATA.mechs.map(m => [m.id, m]));
+const CLIENT = Object.fromEntries(DATA.clients.map(c => [c.id, c]));
+const REAL = DATA.mechs.filter(m => !m.simulated);
+const ROUNDS = 15;
+const state = { mech: "fedavg", seed: "1", round: 1, playing: false, speed: 1, phase: 1, acc: "mean" };
+
+const tip = $("#tip");
+function showTip(html, x, y) {
+  tip.innerHTML = html; tip.style.display = "block";
+  const w = tip.offsetWidth, hh = tip.offsetHeight;
+  tip.style.left = Math.min(x + 14, innerWidth - w - 8) + "px";
+  tip.style.top = Math.max(8, Math.min(y + 14, innerHeight - hh - 8)) + "px";
+}
+const hideTip = () => { tip.style.display = "none"; };
+
+function run(mech, seed) { return DATA.runs[mech][mech === "agent" ? "sim" : seed]; }
+
+/* ------------------------------------------------------------------ line chart */
+function lineChart(host, o) {
+  const W = 720, H = o.h || 320, m = { l: 52, r: o.mr || 18, t: 12, b: 38 };
+  const iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const lg = o.log;
+  const ty = v => lg ? Math.log10(v) : v;
+  const y0 = ty(o.ymin), y1 = ty(o.ymax);
+  const X = x => m.l + (x - o.xmin) / (o.xmax - o.xmin) * iw;
+  const Y = v => m.t + ih - (ty(v) - y0) / (y1 - y0) * ih;
+  const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": o.label });
+  const g = el("g", { class: "axis" }); svg.append(g);
+  for (const t of o.yticks) {
+    g.append(el("line", { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), stroke: "var(--grid)", "stroke-width": 1 }),
+             el("text", { x: m.l - 8, y: Y(t) + 4, "text-anchor": "end" }, o.yfmt ? o.yfmt(t) : t));
+  }
+  for (const t of o.xticks) g.append(el("text", { x: X(t), y: H - m.b + 18, "text-anchor": "middle" }, t));
+  g.append(el("line", { x1: m.l, x2: W - m.r, y1: m.t + ih, y2: m.t + ih, stroke: "var(--axis)", "stroke-width": 1 }),
+           el("text", { x: m.l + iw / 2, y: H - 4, "text-anchor": "middle" }, o.xlabel || "Round"),
+           el("text", { x: 12, y: m.t + ih / 2, "text-anchor": "middle", transform: `rotate(-90 12 ${m.t + ih / 2})` }, o.ylabel));
+  if (o.cursor) svg.append(el("line", { x1: X(o.cursor), x2: X(o.cursor), y1: m.t, y2: m.t + ih, stroke: "var(--muted)", "stroke-width": 1, "stroke-dasharray": "4 4" }));
+  for (const s of o.series) {
+    let d = "", pen = false;
+    for (const p of s.pts) {
+      if (p.y === null || p.y === undefined) { pen = false; continue; }
+      d += (pen ? "L" : "M") + X(p.x).toFixed(1) + " " + Y(Math.min(Math.max(p.y, o.ymin), o.ymax)).toFixed(1);
+      pen = true;
+    }
+    if (d) svg.append(el("path", { d, fill: "none", stroke: s.color, "stroke-width": s.w || 2, "stroke-dasharray": s.dash || null, "stroke-linejoin": "round", "stroke-linecap": "round", opacity: s.opacity || 1 }));
+    const last = [...s.pts].reverse().find(p => p.y !== null && p.y !== undefined);
+    if (last && !s.noEnd) svg.append(el("circle", { cx: X(last.x), cy: Y(Math.min(Math.max(last.y, o.ymin), o.ymax)), r: 3.5, fill: s.color, stroke: "var(--surface)", "stroke-width": 2 }));
+    for (const mk of s.marks || []) {
+      const cx = X(mk.x), cy = Y(mk.y);
+      svg.append(el("path", { d: `M${cx - 5} ${cy - 5}L${cx + 5} ${cy + 5}M${cx + 5} ${cy - 5}L${cx - 5} ${cy + 5}`, stroke: "var(--crit)", "stroke-width": 2, fill: "none" }),
+                 el("text", { x: cx, y: cy - 9, "text-anchor": "middle", style: { fontSize: "11px", fill: "var(--ink)" } }, mk.label));
+    }
+  }
+  for (const l of o.labels || []) svg.append(el("text", { x: X(l.x) + 10, y: Y(l.y), "text-anchor": l.anchor || "start", dy: l.dy || 0, style: { fontSize: "12px", fill: "var(--ink)" } }, l.t));
+  const cross = el("line", { y1: m.t, y2: m.t + ih, stroke: "var(--ink2)", "stroke-width": 1, visibility: "hidden" });
+  const dots = el("g"); svg.append(cross, dots);
+  const hit = el("rect", { x: m.l, y: m.t, width: iw, height: ih, fill: "transparent", style: { cursor: "crosshair" } });
+  svg.append(hit);
+  const xs = [...new Set(o.series.flatMap(s => s.pts.map(p => p.x)))].sort((a, b) => a - b);
+  const move = ev => {
+    const r = svg.getBoundingClientRect();
+    const px = (ev.clientX - r.left) / r.width * W;
+    const xv = o.xmin + (px - m.l) / iw * (o.xmax - o.xmin);
+    const x = xs.reduce((b, c) => Math.abs(c - xv) < Math.abs(b - xv) ? c : b, xs[0]);
+    cross.setAttribute("x1", X(x)); cross.setAttribute("x2", X(x)); cross.setAttribute("visibility", "visible");
+    dots.replaceChildren();
+    const rows = [];
+    for (const s of o.series) {
+      const p = s.pts.find(q => q.x === x);
+      if (!p) continue;
+      if (p.y !== null && p.y !== undefined) dots.append(el("circle", { cx: X(x), cy: Y(Math.min(Math.max(p.y, o.ymin), o.ymax)), r: 5, fill: s.color, stroke: "var(--surface)", "stroke-width": 2 }));
+      rows.push(`<div class="r"><span><span class="dot" style="background:${s.color}"></span> ${s.name}</span><b>${o.tfmt ? o.tfmt(p.y, p) : fmt(p.y)}</b></div>`);
+    }
+    showTip(`<b>${o.xlabel || "Round"} ${x}</b>${rows.join("")}`, ev.clientX, ev.clientY);
+  };
+  hit.addEventListener("mousemove", move);
+  hit.addEventListener("mouseleave", () => { cross.setAttribute("visibility", "hidden"); dots.replaceChildren(); hideTip(); });
+  host.replaceChildren(svg);
+}
+function legend(host, items) {
+  host.replaceChildren(...items.map(i => el("span", {}, el("i", { class: "sw", style: { background: i.color, ...(i.dash ? { background: `repeating-linear-gradient(90deg,${i.color} 0 5px,transparent 5px 8px)` } : {}) } }), i.name)));
+}
+function dataTable(host, head, rows) {
+  host.replaceChildren(el("table", {}, el("thead", {}, el("tr", {}, head.map((h, i) => el("th", { class: i ? "num" : "" }, h)))),
+    el("tbody", {}, rows.map(r => el("tr", {}, r.map((c, i) => el("td", { class: i ? "num" : "" }, c)))))));
+}
+
+/* ------------------------------------------------------------------ stage: network + client table */
+const NET = { cx: 320, cy: 215, rx: 230, ry: 150 };
+const nodePos = DATA.clients.map((c, i) => {
+  const a = -Math.PI / 2 + i * 2 * Math.PI / DATA.clients.length;
+  return { id: c.id, x: NET.cx + NET.rx * Math.cos(a), y: NET.cy + NET.ry * Math.sin(a) };
+});
+const lossIdx = l => l === null ? -1 : l < 0.1 ? 0 : l < 0.3 ? 1 : l < 1 ? 2 : l < 3 ? 3 : 4;
+const lossColor = l => lossIdx(l) < 0 ? "var(--muted)" : `var(--q${lossIdx(l)})`;
+const onFill = k => k >= 3 ? "var(--surface)" : "var(--ink)";   // q3/q4 are the dark steps in light mode and the light steps in dark mode
+const lossBand = ["< 0.1", "0.1–0.3", "0.3–1", "1–3", "≥ 3"];
+const lossFill = ["var(--q0)", "var(--q1)", "var(--q2)", "var(--q3)", "var(--q4)"];
+
+function roundData() {
+  const rr = run(state.mech, state.seed);
+  return rr[Math.min(state.round, rr.length) - 1];
+}
+function shares(w) { const t = Object.values(w).reduce((a, b) => a + b, 0); return Object.fromEntries(Object.entries(w).map(([k, v]) => [k, v / t])); }
+
+function drawNet(p) {           // p in [0,1) while animating, or null when paused
+  const rd = roundData(), sh = shares(rd.weights), sim = MECH[state.mech].simulated;
+  const col = SLOT[state.mech], svg = $("#net");
+  svg.replaceChildren();
+  svg.append(el("title", {}, `${MECH[state.mech].name}, round ${state.round}`));
+  for (const n of nodePos) {
+    svg.append(el("line", { x1: NET.cx, y1: NET.cy, x2: n.x, y2: n.y, stroke: col, "stroke-width": (1.5 + sh[n.id] * 34).toFixed(1), "stroke-linecap": "round", opacity: .55 }));
+  }
+  const phase = p === null ? -1 : Math.floor(p * 4);
+  const aggPulse = phase === 3 ? 1 + 0.06 * Math.sin((p * 4 - 3) * Math.PI) : 1;
+  const accShown = p !== null && p < 0.85 && state.round > 1 ? run(state.mech, state.seed)[state.round - 2].acc : rd.acc;
+  svg.append(el("rect", { x: NET.cx - 62 * aggPulse, y: NET.cy - 34 * aggPulse, width: 124 * aggPulse, height: 68 * aggPulse, rx: 12, fill: "var(--surface)", stroke: "var(--ink)", "stroke-width": 2 }),
+             el("text", { x: NET.cx, y: NET.cy - 9, "text-anchor": "middle", style: { fontSize: "13px", fontWeight: 600, fill: "var(--ink)" } }, "Server"),
+             el("text", { x: NET.cx, y: NET.cy + 12, "text-anchor": "middle", style: { fontSize: "12px" } }, sim ? "(simulated)" : `acc ${fmt(accShown)}%`));
+  DATA.clients.forEach((c, i) => {
+    const n = nodePos[i], r = rd.clients ? rd.clients[c.id] : null;
+    const train = phase === 1 ? 1 + 0.18 * Math.sin((p * 4 - 1) * Math.PI) : 1;
+    const fill = sim ? "var(--surface)" : lossColor(r ? r.loss : null);
+    const shape = c.modality === "2d_public"
+      ? el("circle", { cx: n.x, cy: n.y, r: 24 * train, fill, stroke: "var(--ink)", "stroke-width": 1.5 })
+      : el("rect", { x: n.x - 22 * train, y: n.y - 22 * train, width: 44 * train, height: 44 * train, rx: 9, fill, stroke: "var(--ink)", "stroke-width": 1.5 });
+    svg.append(shape);
+    if (r && r.nan) svg.append(el("text", { x: n.x, y: n.y + 4, "text-anchor": "middle", style: { fontSize: "11px", fontWeight: 700, fill: "var(--surface)" } }, "NaN"));
+    else svg.append(el("text", { x: n.x, y: n.y + 4, "text-anchor": "middle", style: { fontSize: "11px", fontWeight: 600, fill: sim ? "var(--ink)" : onFill(lossIdx(r ? r.loss : null)) } }, `${(sh[c.id] * 100).toFixed(0)}%`));
+    const above = n.y < NET.cy - 20;
+    svg.append(el("text", { x: n.x, y: above ? n.y - 32 : n.y + 42, "text-anchor": "middle", style: { fontSize: "11.5px" } }, c.label));
+    if (state.mech === "fedper") {
+      svg.append(el("rect", { x: n.x + 14, y: n.y + (above ? 16 : -30), width: 14, height: 14, rx: 3, fill: "var(--s3)", stroke: "var(--surface)", "stroke-width": 2 }));
+    }
+  });
+  if (state.mech === "fedper") svg.append(el("text", { x: 632, y: 422, "text-anchor": "end", style: { fontSize: "11px" } }, "■ personal head: never leaves the hospital"));
+  if (p !== null) {                   // packets
+    const dot = (a, b, t, r, kind) => {
+      const x = a.x + (b.x - a.x) * t, y = a.y + (b.y - a.y) * t;
+      return kind === "cv"
+        ? el("path", { d: `M${x} ${y - r}L${x + r} ${y}L${x} ${y + r}L${x - r} ${y}Z`, fill: "var(--ink)", stroke: "var(--surface)", "stroke-width": 1.5 })
+        : el("circle", { cx: x, cy: y, r, fill: col, stroke: "var(--surface)", "stroke-width": 2 });
+    };
+    const S = { x: NET.cx, y: NET.cy };
+    for (const n of nodePos) {
+      if (phase === 0) svg.append(dot(S, n, (p * 4) % 1, 6, "u"));
+      if (phase === 2) {
+        const t = (p * 4 - 2), rad = 5 + sh[n.id] * 26;
+        svg.append(dot(n, S, t, rad, "u"));
+        if (state.mech === "scaffold") svg.append(dot(n, S, Math.max(0, t - 0.12), 5, "cv"));
+      }
+    }
+  }
+  const idx = phase < 0 ? -1 : phase;
+  document.querySelectorAll("#phases span").forEach(s => s.classList.toggle("on", +s.dataset.p === idx));
+}
+
+function drawClients() {
+  const rd = roundData(), sh = shares(rd.weights), m = MECH[state.mech], sim = m.simulated;
+  const extraH = state.mech === "adaptive" ? "Val acc" : state.mech === "confound" ? "Dampening" : state.mech === "agent" ? "Boost" : state.mech === "fedper" ? "Own-head acc" : "";
+  const agentRd = sim ? roundData() : null;
+  $("#clientTbl thead").replaceChildren(el("tr", {}, el("th", {}, "Hospital"), el("th", { class: "barcell" }, "Share of update"),
+    el("th", { class: "num" }, sim ? "—" : "Train loss"), extraH ? el("th", { class: "num" }, extraH) : null));
+  $("#clientTbl tbody").replaceChildren(...DATA.clients.map(c => {
+    const r = rd.clients ? rd.clients[c.id] : null;
+    let extra = "";
+    if (state.mech === "adaptive") extra = fmt(r.val_acc * 100) + "%";
+    else if (state.mech === "confound") extra = r.damp.toFixed(2);
+    else if (state.mech === "agent") extra = agentRd.boosts[c.id].toFixed(2);
+    else if (state.mech === "fedper" && rd.client_acc) extra = fmt(rd.client_acc[c.id]) + "%";
+    return el("tr", {}, el("td", {}, c.label, el("div", { class: "note" }, c.classes)),
+      el("td", { class: "barcell" }, el("div", { style: { display: "flex", gap: "8px", alignItems: "center" } },
+        el("div", { class: "bar", style: { width: (sh[c.id] * 100 * 2.6).toFixed(0) + "px", background: SLOT[state.mech] } }), (sh[c.id] * 100).toFixed(1) + "%")),
+      el("td", { class: "num" }, sim ? "" : (r.nan ? "NaN" : fmt(r.loss, 3))), extraH ? el("td", { class: "num" }, extra) : null);
+  }));
+  $("#ruleTxt").textContent = m.rule + "  Sends each round: " + m.uploads + ".";
+  const st = [];
+  if (sim) st.push(el("div", {}, el("div", { class: "v" }, "—"), el("div", { class: "k" }, "no model: weights only")), el("div", {}, el("span", { class: "pill sim" }, "simulated")));
+  else {
+    st.push(el("div", {}, el("div", { class: "v" }, fmt(rd.acc) + "%"), el("div", { class: "k" }, state.mech === "fedper" ? "mean personalised accuracy" : "global test accuracy")),
+      el("div", {}, el("div", { class: "v" }, rd.loss_nan || rd.loss === null ? (state.mech === "fedper" ? "n/a" : "NaN") : fmt(rd.loss, 2)), el("div", { class: "k" }, "global test loss")));
+    if (rd.loss_nan) st.push(el("div", {}, el("span", { class: "pill bad" }, "model has diverged to NaN")));
+  }
+  $("#stage-stat").replaceChildren(...st);
+}
+
+function drawLegendNet() {
+  const items = [el("span", {}, el("i", { class: "dot", style: { border: "1.5px solid var(--ink)", background: "var(--surface)" } }), "2D public source"),
+                 el("span", {}, el("i", { class: "dot", style: { borderRadius: "3px", border: "1.5px solid var(--ink)", background: "var(--surface)" } }), "3D-derived source")];
+  lossBand.forEach((b, i) => items.push(el("span", {}, el("i", { class: "dot", style: { background: lossFill[i], borderRadius: "3px" } }), "loss " + b)));
+  $("#netLegend").replaceChildren(...items);
+}
+
+/* ------------------------------------------------------------------ other panels */
+function accSeries() {
+  const mode = state.acc;
+  return REAL.map(m => {
+    const pts = [];
+    for (let r = 1; r <= ROUNDS; r++) {
+      const vals = ["1", "2", "3"].map(s => run(m.id, s)[r - 1].acc);
+      pts.push({ x: r, y: mode === "mean" ? vals.reduce((a, b) => a + b, 0) / 3 : run(m.id, mode)[r - 1].acc, seeds: vals });
+    }
+    return { id: m.id, name: m.name, color: SLOT[m.id], pts };
+  });
+}
+function drawAcc() {
+  const ser = accSeries();
+  lineChart($("#accChart"), { label: "Global test accuracy by round for six mechanisms", series: ser, cursor: state.round,
+    xmin: 1, xmax: 15, xticks: [1, 3, 5, 7, 9, 11, 13, 15], ymin: 20, ymax: 100, yticks: [20, 40, 60, 80, 100], ylabel: "Accuracy (%)", yfmt: v => v + "%",
+    tfmt: (y, p) => `${fmt(y)}%` + (state.acc === "mean" ? ` <span class="note">(${p.seeds.map(v => v.toFixed(0)).join("/")})</span>` : "") });
+  legend($("#accLegend"), ser.map(s => ({ name: s.name, color: s.color })));
+  dataTable($("#accTable"), ["Round", ...ser.map(s => s.name)], Array.from({ length: ROUNDS }, (_, i) => [i + 1, ...ser.map(s => fmt(s.pts[i].y))]));
+}
+function drawScaffold() {
+  const series = [], marks = [];
+  const fa = run("fedavg", "1").map(r => ({ x: r.r, y: r.loss }));
+  series.push({ name: "FedAvg (seed 1)", color: SLOT.fedavg, pts: fa });
+  ["1", "2", "3"].forEach((s, i) => {
+    const rr = run("scaffold", s), pts = rr.map(r => ({ x: r.r, y: r.loss }));
+    const firstNan = rr.find(r => r.loss_nan);
+    const s_ = { name: `SCAFFOLD seed ${s}`, color: SLOT.scaffold, dash: ["", "7 4", "2 4"][i], pts, noEnd: true, marks: [] };
+    if (firstNan) s_.marks.push({ x: firstNan.r, y: 3500, label: `NaN (round ${firstNan.r})` });
+    series.push(s_);
+  });
+  lineChart($("#scChart"), { label: "Global model loss by round, log scale, FedAvg versus SCAFFOLD", series, log: true,
+    xmin: 1, xmax: 15, xticks: [1, 3, 5, 7, 9, 11, 13, 15], ymin: 0.1, ymax: 10000, yticks: [0.1, 1, 10, 100, 1000, 10000], ylabel: "Loss (log scale)", yfmt: v => v >= 1 ? v : v,
+    tfmt: y => y === null ? "NaN" : fmt(y, 2) });
+  legend($("#scLegend"), [{ name: "FedAvg, seed 1", color: SLOT.fedavg }, { name: "SCAFFOLD seed 1", color: SLOT.scaffold }, { name: "seed 2", color: SLOT.scaffold, dash: true }, { name: "seed 3", color: SLOT.scaffold, dash: true }]);
+  dataTable($("#scTable"), ["Round", "FedAvg s1", "SCAFFOLD s1", "SCAFFOLD s2", "SCAFFOLD s3"],
+    Array.from({ length: ROUNDS }, (_, i) => [i + 1, ...series.map(s => fmt(s.pts[i].y, 2))]));
+}
+function drawHeat() {
+  const t = $("#heat");
+  const ids = DATA.mechs.map(m => m.id);
+  const head = el("tr", {}, el("th", {}, "Mechanism"), DATA.clients.map(c => el("th", { class: "num" }, c.label)));
+  const rows = ids.map(id => {
+    const rr = run(id, state.seed), rd = rr[Math.min(state.round, rr.length) - 1], sh = shares(rd.weights);
+    return el("tr", {}, el("th", { scope: "row" }, MECH[id].name), DATA.clients.map(c => {
+      const v = sh[c.id] * 100, k = Math.min(4, Math.floor(v / 5));
+      return el("td", { style: { background: lossFill[k], color: k >= 3 ? "var(--surface)" : "var(--ink)" }, title: `${c.label}: ${v.toFixed(1)}%` }, v.toFixed(1) + "%");
+    }));
+  });
+  t.replaceChildren(el("thead", {}, head), el("tbody", {}, rows));
+  $("#wRound").textContent = `round ${state.round}, seed ${state.seed}`;
+  $("#heatKey").replaceChildren("Cell shade = share of the update: ", ...["< 5%", "5–10%", "10–15%", "15–20%", "≥ 20%"].map((t, k) =>
+    el("span", { style: { display: "inline-block", padding: "1px 8px", margin: "0 4px 0 0", borderRadius: "4px", background: lossFill[k], color: onFill(k) } }, t)));
+}
+function drawConfound() {
+  const rd = run("confound", "1")[0];
+  $("#cfBars").replaceChildren(el("table", {}, el("thead", {}, el("tr", {}, el("th", {}, "Hospital"), el("th", { class: "num" }, "Probe accuracy"), el("th", { class: "barcell" }, "Weight multiplier"))),
+    el("tbody", {}, DATA.clients.map(c => {
+      const r = rd.clients[c.id];
+      return el("tr", {}, el("td", {}, c.label, el("div", { class: "note" }, c.classes)),
+        el("td", { class: "num" }, r.score === null ? "not probed" : r.score.toFixed(2)),
+        el("td", { class: "barcell" }, el("div", { style: { display: "flex", gap: "8px", alignItems: "center" } },
+          el("div", { class: "bar", style: { width: (r.damp * 220).toFixed(0) + "px", background: SLOT.confound } }), r.damp.toFixed(2))));
+    }))));
+}
+function drawDp() {
+  const cols = ["var(--q3)", "var(--q2)", "var(--q1)", "var(--ink)"];
+  const spentTxt = d => { const last = d.spent_rounds[d.spent_rounds.length - 1]; return last ? ` (ε spent ${last[0].toFixed(2)}–${last[1].toFixed(2)} across hospitals)` : ""; };
+  const series = DATA.rq3.map((d, i) => ({ name: `${d.label}${spentTxt(d)}`, color: cols[i], w: i === 3 ? 2.5 : 2, pts: d.acc.map((a, j) => ({ x: j + 1, y: a })) }));
+  lineChart($("#dpChart"), { label: "Accuracy by round for four privacy settings", series, h: 280, mr: 96, xmin: 1, xmax: 3, xticks: [1, 2, 3], ymin: 0, ymax: 100, yticks: [0, 25, 50, 75, 100], ylabel: "Accuracy (%)", yfmt: v => v + "%",
+    tfmt: y => fmt(y, 1) + "%",
+    labels: series.map(s => ({ x: 3.04, y: s.pts[2].y, t: s.name.split(" (")[0].replace("ε = ∞", "no privacy"), dy: 4 })) });
+  legend($("#dpLegend"), series.map(s => ({ name: s.name, color: s.color })));
+  dataTable($("#dpTable"), ["Round", ...DATA.rq3.flatMap(d => [d.label + " acc", d.label + " ε spent (min–max)"])],
+    [1, 2, 3].map(r => [r, ...DATA.rq3.flatMap(d => [fmt(d.acc[r - 1], 2) + "%", d.spent_rounds[r - 1] ? `${d.spent_rounds[r - 1][0].toFixed(2)}–${d.spent_rounds[r - 1][1].toFixed(2)}` : "none"])]));
+}
+function drawAgent() {
+  const sim = DATA.runs.agent.sim, base = DATA.agent.fixed_modality["2d_public"] * 100, tgt = DATA.agent.target_modality["2d_public"] * 100;
+  const series = [
+    { name: "Fixed (FedProx, image count)", color: SLOT.fedprox, pts: sim.map(s => ({ x: s.r, y: base })), noEnd: true },
+    { name: "Agent policy (simulated)", color: SLOT.agent, pts: sim.map(s => ({ x: s.r, y: s.modality["2d_public"] * 100 })) },
+    { name: "Target: equal modality share", color: "var(--muted)", dash: "6 4", w: 1.5, pts: sim.map(s => ({ x: s.r, y: tgt })), noEnd: true }];
+  lineChart($("#agChart"), { label: "Share of the aggregate update held by 2D public sources, fixed weighting versus simulated agent", series, h: 280,
+    xmin: 1, xmax: 15, xticks: [1, 3, 5, 7, 9, 11, 13, 15], ymin: 40, ymax: 55, yticks: [40, 45, 50, 55], ylabel: "2D-source share (%)", yfmt: v => v + "%", tfmt: y => fmt(y, 1) + "%" });
+  legend($("#agLegend"), series.map(s => ({ name: s.name, color: s.color, dash: !!s.dash })));
+}
+function drawNumbers() {
+  const A = DATA.auc, rows = [el("thead", {}, el("tr", {}, ["Mechanism", "Seed 1", "Seed 2", "Seed 3", "Mean ± SD acc (%)", "AUC mean ± SD", "Δ AUC vs centralized"].map((h, i) => el("th", { class: i ? "num" : "" }, h))))];
+  const body = REAL.map(m => {
+    const f = ["1", "2", "3"].map(s => run(m.id, s)[ROUNDS - 1].acc), mean = f.reduce((a, b) => a + b, 0) / 3;
+    const sd = Math.sqrt(f.reduce((a, b) => a + (b - mean) ** 2, 0) / 2), au = A.mechs[m.id];
+    return el("tr", {}, el("td", {}, el("span", { class: "dot", style: { background: SLOT[m.id], marginRight: "8px" } }), m.name),
+      f.map(v => el("td", { class: "num" }, fmt(v, 2))), el("td", { class: "num" }, `${mean.toFixed(2)} ± ${sd.toFixed(2)}`),
+      el("td", { class: "num" }, au ? `${au.mean.toFixed(4)} ± ${au.sd.toFixed(4)}` : "N/A (diverged)"),
+      el("td", { class: "num" }, au ? (au.mean - A.central).toFixed(4).replace("-", "−") : "N/A"));
+  });
+  $("#numTbl").replaceChildren(...rows, el("tbody", {}, body));
+}
+
+/* ------------------------------------------------------------------ controls + animation */
+function renderStage(p = null) { drawNet(p); drawClients(); }
+function renderAll() {
+  $("#roundSl").value = state.round; $("#roundLbl").textContent = state.round;
+  $("#seedSel").disabled = MECH[state.mech].simulated;
+  renderStage(state.playing ? state.phase : null);
+  drawAcc(); drawHeat();
+}
+function buildMechButtons() {
+  const host = $("#mechBtns");
+  host.replaceChildren(...DATA.mechs.map(m => {
+    const b = el("button", { type: "button", "aria-pressed": m.id === state.mech ? "true" : "false", "data-m": m.id }, el("i", { class: "dot", style: { background: SLOT[m.id] } }), m.name);
+    b.addEventListener("click", () => { state.mech = m.id; host.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.m === m.id))); renderAll(); });
+    return b;
+  }));
+}
+let raf = 0, t0 = 0;
+function frame(ts) {
+  if (!state.playing) return;
+  if (!t0) t0 = ts;
+  const dur = 4200 / state.speed;
+  let p = (ts - t0) / dur;
+  if (p >= 1) {
+    if (state.round >= ROUNDS) { stop(); return; }
+    state.round += 1; t0 = ts; p = 0;
+    $("#roundSl").value = state.round; $("#roundLbl").textContent = state.round; drawAcc(); drawHeat();
+  }
+  state.phase = p; renderStage(p);
+  raf = requestAnimationFrame(frame);
+}
+function play() {
+  if (state.round >= ROUNDS) state.round = 1;
+  state.playing = true; t0 = 0; $("#playBtn").textContent = "❚❚ Pause"; raf = requestAnimationFrame(frame);
+}
+function stop() { state.playing = false; cancelAnimationFrame(raf); $("#playBtn").textContent = "▶ Play"; renderAll(); }
+$("#playBtn").addEventListener("click", () => state.playing ? stop() : play());
+$("#prevBtn").addEventListener("click", () => { if (state.playing) stop(); state.round = Math.max(1, state.round - 1); renderAll(); });
+$("#nextBtn").addEventListener("click", () => { if (state.playing) stop(); state.round = Math.min(ROUNDS, state.round + 1); renderAll(); });
+$("#roundSl").addEventListener("input", e => { if (state.playing) stop(); state.round = +e.target.value; renderAll(); });
+$("#seedSel").addEventListener("change", e => { state.seed = e.target.value; renderAll(); });
+$("#speedSel").addEventListener("change", e => { state.speed = +e.target.value; });
+$("#accMode").addEventListener("change", e => { state.acc = e.target.value; drawAcc(); });
+document.addEventListener("keydown", e => {
+  if (e.target.matches("input,select,textarea")) return;
+  if (e.key === " ") { e.preventDefault(); $("#playBtn").click(); }
+  if (e.key === "ArrowRight") $("#nextBtn").click();
+  if (e.key === "ArrowLeft") $("#prevBtn").click();
+});
+
+const themeBtn = $("#themeBtn"); let theme = "auto";
+try { theme = localStorage.getItem("flTheme") || "auto"; } catch (e) { /* storage blocked: stay on auto */ }
+{   // shareable views: ?mech=scaffold&seed=2&round=9&acc=1&theme=light
+  const qp = new URLSearchParams(location.search);
+  if (["light", "dark"].includes(qp.get("theme"))) theme = qp.get("theme");
+  if (MECH[qp.get("mech")]) state.mech = qp.get("mech");
+  if (["1", "2", "3"].includes(qp.get("seed"))) { state.seed = qp.get("seed"); $("#seedSel").value = state.seed; }
+  if (+qp.get("round") >= 1 && +qp.get("round") <= ROUNDS) state.round = +qp.get("round");
+  if (["mean", "1", "2", "3"].includes(qp.get("acc"))) { state.acc = qp.get("acc"); $("#accMode").value = state.acc; }
+  const only = qp.get("only");     // ?only=<section id>: show just that card (used to render figures)
+  if (only) document.querySelectorAll("section.card, header, footer, .banner").forEach(e => { if (e.id !== only) e.style.display = "none"; });
+}
+function applyTheme() {
+  if (theme === "auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", theme);
+  themeBtn.textContent = "Theme: " + theme;
+}
+themeBtn.addEventListener("click", () => {
+  theme = theme === "auto" ? "light" : theme === "light" ? "dark" : "auto";
+  try { localStorage.setItem("flTheme", theme); } catch (e) { /* ignore */ }
+  applyTheme();
+});
+
+applyTheme(); buildMechButtons(); drawLegendNet(); drawScaffold(); drawConfound(); drawDp(); drawAgent(); drawNumbers(); renderAll();
+</script>
+</body>
+</html>

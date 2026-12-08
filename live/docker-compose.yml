@@ -1,0 +1,64 @@
+# Live federated demo: one server + eight hospitals, each in its own container.
+#   docker compose up --build        then open http://localhost:8080/
+# Each hospital generates its own data inside its container (no volumes, no shared files): the only thing that can
+# reach the server is what the hospital posts over HTTP. LATENCY_MS adds simulated network delay so the phases are visible.
+name: fl-live
+
+x-hospital: &hospital
+  image: fl-live:latest
+  command: ["python", "hospital.py"]
+  depends_on: [server]
+  restart: unless-stopped
+  networks: [federation]
+
+services:
+  server:
+    build: .
+    image: fl-live:latest
+    command: ["python", "server.py"]
+    ports: ["127.0.0.1:8080:8080"]   # this machine only: the control endpoints have no authentication
+    networks: [federation]
+    restart: unless-stopped
+
+  hospital-nickparvar:
+    <<: *hospital
+    hostname: hospital-nickparvar
+    environment: {HOSPITAL_ID: kaggle_nickparvar, SERVER_URL: "http://server:8080", LATENCY_MS: "350"}
+
+  hospital-sartaj:
+    <<: *hospital
+    hostname: hospital-sartaj
+    environment: {HOSPITAL_ID: kaggle_sartaj_br35h, SERVER_URL: "http://server:8080", LATENCY_MS: "350"}
+
+  hospital-cheng:
+    <<: *hospital
+    hostname: hospital-cheng
+    environment: {HOSPITAL_ID: cheng_figshare, SERVER_URL: "http://server:8080", LATENCY_MS: "350"}
+
+  hospital-utsw:
+    <<: *hospital
+    hostname: hospital-utsw
+    environment: {HOSPITAL_ID: utsw_glioma, SERVER_URL: "http://server:8080", LATENCY_MS: "350"}
+
+  hospital-openneuro:
+    <<: *hospital
+    hostname: hospital-openneuro
+    environment: {HOSPITAL_ID: openneuro_eu_gbm, SERVER_URL: "http://server:8080", LATENCY_MS: "350"}
+
+  hospital-upenn:
+    <<: *hospital
+    hostname: hospital-upenn
+    environment: {HOSPITAL_ID: upenn_gbm_train, SERVER_URL: "http://server:8080", LATENCY_MS: "350"}
+
+  hospital-remind:
+    <<: *hospital
+    hostname: hospital-remind
+    environment: {HOSPITAL_ID: remind_glioma, SERVER_URL: "http://server:8080", LATENCY_MS: "350"}
+
+  hospital-aomic:
+    <<: *hospital
+    hostname: hospital-aomic
+    environment: {HOSPITAL_ID: aomic_notumor, SERVER_URL: "http://server:8080", LATENCY_MS: "350"}
+
+networks:
+  federation: {}

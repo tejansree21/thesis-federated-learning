@@ -1,0 +1,59 @@
+{
+ "hamming_threshold": 4,
+ "pairs": {
+  "kaggle_nickparvar vs kaggle_sartaj_br35h": {
+   "n_a": 5600,
+   "n_b": 4370,
+   "a_with_exact_duplicate_in_b": 3127,
+   "a_with_near_duplicate_in_b": 4333
+  },
+  "cheng_figshare vs kaggle_nickparvar": {
+   "n_a": 3064,
+   "n_b": 5600,
+   "a_with_exact_duplicate_in_b": 0,
+   "a_with_near_duplicate_in_b": 136
+  },
+  "cheng_figshare vs kaggle_sartaj_br35h": {
+   "n_a": 3064,
+   "n_b": 4370,
+   "a_with_exact_duplicate_in_b": 0,
+   "a_with_near_duplicate_in_b": 112
+  },
+  "eval_meningioma vs kaggle_nickparvar": {
+   "n_a": 75,
+   "n_b": 5600,
+   "a_with_exact_duplicate_in_b": 0,
+   "a_with_near_duplicate_in_b": 48
+  },
+  "eval_meningioma vs kaggle_sartaj_br35h": {
+   "n_a": 75,
+   "n_b": 4370,
+   "a_with_exact_duplicate_in_b": 1,
+   "a_with_near_duplicate_in_b": 44
+  },
+  "eval_meningioma vs cheng_figshare": {
+   "n_a": 75,
+   "n_b": 3064,
+   "a_with_exact_duplicate_in_b": 0,
+   "a_with_near_duplicate_in_b": 4
+  },
+  "eval_pituitary vs kaggle_nickparvar": {
+   "n_a": 45,
+   "n_b": 5600,
+   "a_with_exact_duplicate_in_b": 0,
+   "a_with_near_duplicate_in_b": 20
+  },
+  "eval_pituitary vs kaggle_sartaj_br35h": {
+   "n_a": 45,
+   "n_b": 4370,
+   "a_with_exact_duplicate_in_b": 9,
+   "a_with_near_duplicate_in_b": 15
+  },
+  "eval_pituitary vs cheng_figshare": {
+   "n_a": 45,
+   "n_b": 3064,
+   "a_with_exact_duplicate_in_b": 0,
+   "a_with_near_duplicate_in_b": 0
+  }
+ }
+}

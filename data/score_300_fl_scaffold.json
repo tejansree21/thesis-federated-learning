@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "UPENN-GBM-00003",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00004",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00009",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00012",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00013",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00014",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00015",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00016",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00018",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00019",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00020",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00025",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00026",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00033",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00037",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00038",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00043",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00044",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00046",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00057",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00058",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00061",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00062",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00063",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00064",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00066",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00067",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00073",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00079",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00087",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00102",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00103",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00104",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00108",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00109",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00110",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00111",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00112",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00113",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "UPENN-GBM-00114",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00121-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00055-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00133-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00210-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00014-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00026-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00158-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00041-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00129-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00175-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00015-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00152-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00081-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00011-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00037-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00138-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00136-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00025-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00095-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00206-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00163-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00137-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00215-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00171-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00047-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00092-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00174-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00228-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00226-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00179-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00012-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00050-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00116-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00080-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00225-000",
+    "truth": "glioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0689",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0130",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0719",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0390",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0704",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0827",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0229",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0105",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0724",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0915",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0774",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0234",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0495",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0100",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0696",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0865",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0075",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0705",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0072",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0756",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0250",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0650",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0907",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0686",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0593",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0409",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0623",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0727",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0616",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0469",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0387",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0345",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0900",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0329",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0084",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0722",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0797",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0676",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0649",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0450",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0605",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0374",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0748",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0081",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0916",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0664",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0575",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0215",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0760",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0199",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0647",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0744",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0047",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0082",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0703",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0834",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0736",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0460",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0840",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0808",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0077",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0096",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0362",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0631",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0868",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0853",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0404",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0759",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0371",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0520",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0458",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0028",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0619",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0226",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "sub-0090",
+    "truth": "notumor",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_288.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_6.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_233.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_33.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_106.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_93.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_139.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_66.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_8.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_12.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_19.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_187.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_235.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_43.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_83.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_212.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_191.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_26.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_134.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_7.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_204.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_64.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_198.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_171.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_53.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_181.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_112.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_76.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_44.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_88.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_42.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_113.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_11.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_23.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_278.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_90.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_127.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_136.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_100.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_73.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_2.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_252.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_177.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_267.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_153.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_64.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_57.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_243.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_291.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_40.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_50.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_30.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_216.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_99.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_52.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_264.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_190.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_188.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_54.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_228.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_30.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_34.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_94.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_37.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_101.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_209.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_81.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_57.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_163.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_283.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_3.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_53.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-aug-me_1.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_268.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-me_253.jpg",
+    "truth": "meningioma",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_145.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_267.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_382.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_110.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_131.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_195.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_272.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_168.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_391.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_215.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_259.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_377.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_317.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_155.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_152.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_323.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_313.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_32.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_321.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_242.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_138.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_165.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_146.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_84.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_257.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_80.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_220.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_58.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_173.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_337.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_109.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_194.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_342.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_266.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_167.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_57.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_35.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_89.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_236.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_396.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_140.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_6.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_219.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_338.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "Te-pi_268.jpg",
+    "truth": "pituitary",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-004",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-005",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-007",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-014",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-029",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-030",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-035",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-036",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-038",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-042",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-043",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-047",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-061",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-064",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-072",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-073",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-084",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-090",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-099",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-103",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "ReMIND-104",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00009-000",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00018-000",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00040-000",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00045-000",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00062-000",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00073-000",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00089-000",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00091-000",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  },
+  {
+    "id": "BraTS-SSA-00105-000",
+    "truth": "not_4_classes",
+    "pred": null,
+    "max_prob": null,
+    "probs": null,
+    "correct": false
+  }
+]

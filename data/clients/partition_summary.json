@@ -1,0 +1,91 @@
+{
+  "kaggle_nickparvar": {
+    "n_images": 5600,
+    "n_patients": null,
+    "class_counts": {
+      "glioma": 1400,
+      "meningioma": 1400,
+      "notumor": 1400,
+      "pituitary": 1400
+    },
+    "sources": [
+      "nickparvar"
+    ]
+  },
+  "kaggle_sartaj_br35h": {
+    "n_images": 4370,
+    "n_patients": null,
+    "class_counts": {
+      "glioma": 826,
+      "meningioma": 822,
+      "notumor": 1895,
+      "pituitary": 827
+    },
+    "sources": [
+      "br35h",
+      "sartaj"
+    ]
+  },
+  "cheng_figshare": {
+    "n_images": 3064,
+    "n_patients": 233,
+    "class_counts": {
+      "meningioma": 708,
+      "pituitary": 930,
+      "glioma": 1426
+    },
+    "sources": [
+      "cheng_figshare"
+    ]
+  },
+  "upenn_gbm_train": {
+    "n_images": 2403,
+    "n_patients": 307,
+    "class_counts": {
+      "glioma": 2403
+    },
+    "sources": [
+      "upenn_gbm_train"
+    ]
+  },
+  "remind_glioma": {
+    "n_images": 313,
+    "n_patients": 82,
+    "class_counts": {
+      "glioma": 313
+    },
+    "sources": [
+      "remind"
+    ]
+  },
+  "utsw_glioma": {
+    "n_images": 5000,
+    "n_patients": 625,
+    "class_counts": {
+      "glioma": 5000
+    },
+    "sources": [
+      "utsw_glioma"
+    ]
+  },
+  "openneuro_eu_gbm": {
+    "n_images": 2525,
+    "n_patients": 363,
+    "class_counts": {
+      "glioma": 2525
+    },
+    "sources": [
+      "openneuro_eu_gbm"
+    ]
+  },
+  "aomic_notumor": {
+    "n_images": 5824,
+    "n_patients": 728,
+    "class_counts": {
+      "notumor": 5824
+    },
+    "sources": [
+      "aomic_id1000"
+    ]
+  }
+}

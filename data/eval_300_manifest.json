@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "UPENN-GBM-00003",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00003"
+  },
+  {
+    "id": "UPENN-GBM-00004",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00004"
+  },
+  {
+    "id": "UPENN-GBM-00009",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00009"
+  },
+  {
+    "id": "UPENN-GBM-00012",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00012"
+  },
+  {
+    "id": "UPENN-GBM-00013",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00013"
+  },
+  {
+    "id": "UPENN-GBM-00014",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00014"
+  },
+  {
+    "id": "UPENN-GBM-00015",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00015"
+  },
+  {
+    "id": "UPENN-GBM-00016",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00016"
+  },
+  {
+    "id": "UPENN-GBM-00018",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00018"
+  },
+  {
+    "id": "UPENN-GBM-00019",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00019"
+  },
+  {
+    "id": "UPENN-GBM-00020",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00020"
+  },
+  {
+    "id": "UPENN-GBM-00025",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00025"
+  },
+  {
+    "id": "UPENN-GBM-00026",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00026"
+  },
+  {
+    "id": "UPENN-GBM-00033",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00033"
+  },
+  {
+    "id": "UPENN-GBM-00037",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00037"
+  },
+  {
+    "id": "UPENN-GBM-00038",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00038"
+  },
+  {
+    "id": "UPENN-GBM-00043",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00043"
+  },
+  {
+    "id": "UPENN-GBM-00044",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00044"
+  },
+  {
+    "id": "UPENN-GBM-00046",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00046"
+  },
+  {
+    "id": "UPENN-GBM-00057",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00057"
+  },
+  {
+    "id": "UPENN-GBM-00058",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00058"
+  },
+  {
+    "id": "UPENN-GBM-00061",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00061"
+  },
+  {
+    "id": "UPENN-GBM-00062",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00062"
+  },
+  {
+    "id": "UPENN-GBM-00063",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00063"
+  },
+  {
+    "id": "UPENN-GBM-00064",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00064"
+  },
+  {
+    "id": "UPENN-GBM-00066",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00066"
+  },
+  {
+    "id": "UPENN-GBM-00067",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00067"
+  },
+  {
+    "id": "UPENN-GBM-00073",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00073"
+  },
+  {
+    "id": "UPENN-GBM-00079",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00079"
+  },
+  {
+    "id": "UPENN-GBM-00087",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00087"
+  },
+  {
+    "id": "UPENN-GBM-00102",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00102"
+  },
+  {
+    "id": "UPENN-GBM-00103",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00103"
+  },
+  {
+    "id": "UPENN-GBM-00104",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00104"
+  },
+  {
+    "id": "UPENN-GBM-00108",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00108"
+  },
+  {
+    "id": "UPENN-GBM-00109",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00109"
+  },
+  {
+    "id": "UPENN-GBM-00110",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00110"
+  },
+  {
+    "id": "UPENN-GBM-00111",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00111"
+  },
+  {
+    "id": "UPENN-GBM-00112",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00112"
+  },
+  {
+    "id": "UPENN-GBM-00113",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00113"
+  },
+  {
+    "id": "UPENN-GBM-00114",
+    "truth": "glioma",
+    "format": "3d_dicom",
+    "source": "upenn_gbm_heldout40",
+    "path": "eval_300\\glioma\\UPENN-GBM-00114"
+  },
+  {
+    "id": "BraTS-SSA-00121-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00121-000"
+  },
+  {
+    "id": "BraTS-SSA-00055-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00055-000"
+  },
+  {
+    "id": "BraTS-SSA-00133-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00133-000"
+  },
+  {
+    "id": "BraTS-SSA-00210-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00210-000"
+  },
+  {
+    "id": "BraTS-SSA-00014-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00014-000"
+  },
+  {
+    "id": "BraTS-SSA-00026-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00026-000"
+  },
+  {
+    "id": "BraTS-SSA-00158-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00158-000"
+  },
+  {
+    "id": "BraTS-SSA-00041-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00041-000"
+  },
+  {
+    "id": "BraTS-SSA-00129-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00129-000"
+  },
+  {
+    "id": "BraTS-SSA-00175-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00175-000"
+  },
+  {
+    "id": "BraTS-SSA-00015-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00015-000"
+  },
+  {
+    "id": "BraTS-SSA-00152-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00152-000"
+  },
+  {
+    "id": "BraTS-SSA-00081-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00081-000"
+  },
+  {
+    "id": "BraTS-SSA-00011-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00011-000"
+  },
+  {
+    "id": "BraTS-SSA-00037-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00037-000"
+  },
+  {
+    "id": "BraTS-SSA-00138-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00138-000"
+  },
+  {
+    "id": "BraTS-SSA-00136-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00136-000"
+  },
+  {
+    "id": "BraTS-SSA-00025-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00025-000"
+  },
+  {
+    "id": "BraTS-SSA-00095-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00095-000"
+  },
+  {
+    "id": "BraTS-SSA-00206-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00206-000"
+  },
+  {
+    "id": "BraTS-SSA-00163-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00163-000"
+  },
+  {
+    "id": "BraTS-SSA-00137-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00137-000"
+  },
+  {
+    "id": "BraTS-SSA-00215-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00215-000"
+  },
+  {
+    "id": "BraTS-SSA-00171-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00171-000"
+  },
+  {
+    "id": "BraTS-SSA-00047-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00047-000"
+  },
+  {
+    "id": "BraTS-SSA-00092-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00092-000"
+  },
+  {
+    "id": "BraTS-SSA-00174-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00174-000"
+  },
+  {
+    "id": "BraTS-SSA-00228-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00228-000"
+  },
+  {
+    "id": "BraTS-SSA-00226-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00226-000"
+  },
+  {
+    "id": "BraTS-SSA-00179-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00179-000"
+  },
+  {
+    "id": "BraTS-SSA-00012-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00012-000"
+  },
+  {
+    "id": "BraTS-SSA-00050-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00050-000"
+  },
+  {
+    "id": "BraTS-SSA-00116-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00116-000"
+  },
+  {
+    "id": "BraTS-SSA-00080-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00080-000"
+  },
+  {
+    "id": "BraTS-SSA-00225-000",
+    "truth": "glioma",
+    "format": "3d_nifti",
+    "source": "brats_africa",
+    "path": "eval_300\\glioma\\BraTS-SSA-00225-000"
+  },
+  {
+    "id": "sub-0689",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0689"
+  },
+  {
+    "id": "sub-0130",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0130"
+  },
+  {
+    "id": "sub-0719",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0719"
+  },
+  {
+    "id": "sub-0390",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0390"
+  },
+  {
+    "id": "sub-0704",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0704"
+  },
+  {
+    "id": "sub-0827",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0827"
+  },
+  {
+    "id": "sub-0229",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0229"
+  },
+  {
+    "id": "sub-0105",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0105"
+  },
+  {
+    "id": "sub-0724",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0724"
+  },
+  {
+    "id": "sub-0915",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0915"
+  },
+  {
+    "id": "sub-0774",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0774"
+  },
+  {
+    "id": "sub-0234",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0234"
+  },
+  {
+    "id": "sub-0495",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0495"
+  },
+  {
+    "id": "sub-0100",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0100"
+  },
+  {
+    "id": "sub-0696",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0696"
+  },
+  {
+    "id": "sub-0865",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0865"
+  },
+  {
+    "id": "sub-0075",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0075"
+  },
+  {
+    "id": "sub-0705",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0705"
+  },
+  {
+    "id": "sub-0072",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0072"
+  },
+  {
+    "id": "sub-0756",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0756"
+  },
+  {
+    "id": "sub-0250",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0250"
+  },
+  {
+    "id": "sub-0650",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0650"
+  },
+  {
+    "id": "sub-0907",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0907"
+  },
+  {
+    "id": "sub-0686",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0686"
+  },
+  {
+    "id": "sub-0593",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0593"
+  },
+  {
+    "id": "sub-0409",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0409"
+  },
+  {
+    "id": "sub-0623",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0623"
+  },
+  {
+    "id": "sub-0727",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0727"
+  },
+  {
+    "id": "sub-0616",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0616"
+  },
+  {
+    "id": "sub-0469",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0469"
+  },
+  {
+    "id": "sub-0387",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0387"
+  },
+  {
+    "id": "sub-0345",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0345"
+  },
+  {
+    "id": "sub-0900",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0900"
+  },
+  {
+    "id": "sub-0329",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0329"
+  },
+  {
+    "id": "sub-0084",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0084"
+  },
+  {
+    "id": "sub-0722",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0722"
+  },
+  {
+    "id": "sub-0797",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0797"
+  },
+  {
+    "id": "sub-0676",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0676"
+  },
+  {
+    "id": "sub-0649",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0649"
+  },
+  {
+    "id": "sub-0450",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0450"
+  },
+  {
+    "id": "sub-0605",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0605"
+  },
+  {
+    "id": "sub-0374",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0374"
+  },
+  {
+    "id": "sub-0748",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0748"
+  },
+  {
+    "id": "sub-0081",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0081"
+  },
+  {
+    "id": "sub-0916",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0916"
+  },
+  {
+    "id": "sub-0664",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0664"
+  },
+  {
+    "id": "sub-0575",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0575"
+  },
+  {
+    "id": "sub-0215",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0215"
+  },
+  {
+    "id": "sub-0760",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0760"
+  },
+  {
+    "id": "sub-0199",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0199"
+  },
+  {
+    "id": "sub-0647",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0647"
+  },
+  {
+    "id": "sub-0744",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0744"
+  },
+  {
+    "id": "sub-0047",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0047"
+  },
+  {
+    "id": "sub-0082",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0082"
+  },
+  {
+    "id": "sub-0703",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0703"
+  },
+  {
+    "id": "sub-0834",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0834"
+  },
+  {
+    "id": "sub-0736",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0736"
+  },
+  {
+    "id": "sub-0460",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0460"
+  },
+  {
+    "id": "sub-0840",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0840"
+  },
+  {
+    "id": "sub-0808",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0808"
+  },
+  {
+    "id": "sub-0077",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0077"
+  },
+  {
+    "id": "sub-0096",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0096"
+  },
+  {
+    "id": "sub-0362",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0362"
+  },
+  {
+    "id": "sub-0631",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0631"
+  },
+  {
+    "id": "sub-0868",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0868"
+  },
+  {
+    "id": "sub-0853",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0853"
+  },
+  {
+    "id": "sub-0404",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0404"
+  },
+  {
+    "id": "sub-0759",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0759"
+  },
+  {
+    "id": "sub-0371",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0371"
+  },
+  {
+    "id": "sub-0520",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0520"
+  },
+  {
+    "id": "sub-0458",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0458"
+  },
+  {
+    "id": "sub-0028",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0028"
+  },
+  {
+    "id": "sub-0619",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0619"
+  },
+  {
+    "id": "sub-0226",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0226"
+  },
+  {
+    "id": "sub-0090",
+    "truth": "notumor",
+    "format": "3d_nifti",
+    "source": "aomic_id1000",
+    "path": "eval_300\\notumor\\sub-0090"
+  },
+  {
+    "id": "Te-me_288.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_288.jpg"
+  },
+  {
+    "id": "Te-aug-me_6.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_6.jpg"
+  },
+  {
+    "id": "Te-me_233.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_233.jpg"
+  },
+  {
+    "id": "Te-aug-me_33.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_33.jpg"
+  },
+  {
+    "id": "Te-me_106.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_106.jpg"
+  },
+  {
+    "id": "Te-me_93.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_93.jpg"
+  },
+  {
+    "id": "Te-me_139.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_139.jpg"
+  },
+  {
+    "id": "Te-aug-me_66.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_66.jpg"
+  },
+  {
+    "id": "Te-me_8.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_8.jpg"
+  },
+  {
+    "id": "Te-me_12.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_12.jpg"
+  },
+  {
+    "id": "Te-me_19.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_19.jpg"
+  },
+  {
+    "id": "Te-me_187.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_187.jpg"
+  },
+  {
+    "id": "Te-me_235.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_235.jpg"
+  },
+  {
+    "id": "Te-aug-me_43.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_43.jpg"
+  },
+  {
+    "id": "Te-aug-me_83.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_83.jpg"
+  },
+  {
+    "id": "Te-me_212.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_212.jpg"
+  },
+  {
+    "id": "Te-me_191.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_191.jpg"
+  },
+  {
+    "id": "Te-me_26.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_26.jpg"
+  },
+  {
+    "id": "Te-me_134.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_134.jpg"
+  },
+  {
+    "id": "Te-aug-me_7.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_7.jpg"
+  },
+  {
+    "id": "Te-me_204.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_204.jpg"
+  },
+  {
+    "id": "Te-me_64.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_64.jpg"
+  },
+  {
+    "id": "Te-me_198.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_198.jpg"
+  },
+  {
+    "id": "Te-me_171.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_171.jpg"
+  },
+  {
+    "id": "Te-me_53.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_53.jpg"
+  },
+  {
+    "id": "Te-me_181.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_181.jpg"
+  },
+  {
+    "id": "Te-me_112.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_112.jpg"
+  },
+  {
+    "id": "Te-aug-me_76.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_76.jpg"
+  },
+  {
+    "id": "Te-aug-me_44.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_44.jpg"
+  },
+  {
+    "id": "Te-aug-me_88.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_88.jpg"
+  },
+  {
+    "id": "Te-me_42.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_42.jpg"
+  },
+  {
+    "id": "Te-me_113.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_113.jpg"
+  },
+  {
+    "id": "Te-aug-me_11.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_11.jpg"
+  },
+  {
+    "id": "Te-me_23.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_23.jpg"
+  },
+  {
+    "id": "Te-me_278.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_278.jpg"
+  },
+  {
+    "id": "Te-aug-me_90.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_90.jpg"
+  },
+  {
+    "id": "Te-me_127.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_127.jpg"
+  },
+  {
+    "id": "Te-me_136.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_136.jpg"
+  },
+  {
+    "id": "Te-aug-me_100.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_100.jpg"
+  },
+  {
+    "id": "Te-aug-me_73.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_73.jpg"
+  },
+  {
+    "id": "Te-me_2.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_2.jpg"
+  },
+  {
+    "id": "Te-me_252.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_252.jpg"
+  },
+  {
+    "id": "Te-me_177.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_177.jpg"
+  },
+  {
+    "id": "Te-me_267.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_267.jpg"
+  },
+  {
+    "id": "Te-me_153.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_153.jpg"
+  },
+  {
+    "id": "Te-aug-me_64.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_64.jpg"
+  },
+  {
+    "id": "Te-me_57.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_57.jpg"
+  },
+  {
+    "id": "Te-me_243.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_243.jpg"
+  },
+  {
+    "id": "Te-me_291.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_291.jpg"
+  },
+  {
+    "id": "Te-me_40.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_40.jpg"
+  },
+  {
+    "id": "Te-me_50.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_50.jpg"
+  },
+  {
+    "id": "Te-aug-me_30.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_30.jpg"
+  },
+  {
+    "id": "Te-me_216.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_216.jpg"
+  },
+  {
+    "id": "Te-me_99.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_99.jpg"
+  },
+  {
+    "id": "Te-me_52.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_52.jpg"
+  },
+  {
+    "id": "Te-me_264.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_264.jpg"
+  },
+  {
+    "id": "Te-me_190.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_190.jpg"
+  },
+  {
+    "id": "Te-me_188.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_188.jpg"
+  },
+  {
+    "id": "Te-aug-me_54.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_54.jpg"
+  },
+  {
+    "id": "Te-me_228.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_228.jpg"
+  },
+  {
+    "id": "Te-me_30.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_30.jpg"
+  },
+  {
+    "id": "Te-aug-me_34.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_34.jpg"
+  },
+  {
+    "id": "Te-aug-me_94.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_94.jpg"
+  },
+  {
+    "id": "Te-aug-me_37.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_37.jpg"
+  },
+  {
+    "id": "Te-me_101.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_101.jpg"
+  },
+  {
+    "id": "Te-me_209.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_209.jpg"
+  },
+  {
+    "id": "Te-aug-me_81.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_81.jpg"
+  },
+  {
+    "id": "Te-aug-me_57.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_57.jpg"
+  },
+  {
+    "id": "Te-me_163.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_163.jpg"
+  },
+  {
+    "id": "Te-me_283.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_283.jpg"
+  },
+  {
+    "id": "Te-aug-me_3.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_3.jpg"
+  },
+  {
+    "id": "Te-aug-me_53.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_53.jpg"
+  },
+  {
+    "id": "Te-aug-me_1.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-aug-me_1.jpg"
+  },
+  {
+    "id": "Te-me_268.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_268.jpg"
+  },
+  {
+    "id": "Te-me_253.jpg",
+    "truth": "meningioma",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\meningioma\\nickparvar_test_Te-me_253.jpg"
+  },
+  {
+    "id": "Te-pi_145.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_145.jpg"
+  },
+  {
+    "id": "Te-pi_267.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_267.jpg"
+  },
+  {
+    "id": "Te-pi_382.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_382.jpg"
+  },
+  {
+    "id": "Te-pi_110.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_110.jpg"
+  },
+  {
+    "id": "Te-pi_131.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_131.jpg"
+  },
+  {
+    "id": "Te-pi_195.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_195.jpg"
+  },
+  {
+    "id": "Te-pi_272.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_272.jpg"
+  },
+  {
+    "id": "Te-pi_168.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_168.jpg"
+  },
+  {
+    "id": "Te-pi_391.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_391.jpg"
+  },
+  {
+    "id": "Te-pi_215.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_215.jpg"
+  },
+  {
+    "id": "Te-pi_259.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_259.jpg"
+  },
+  {
+    "id": "Te-pi_377.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_377.jpg"
+  },
+  {
+    "id": "Te-pi_317.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_317.jpg"
+  },
+  {
+    "id": "Te-pi_155.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_155.jpg"
+  },
+  {
+    "id": "Te-pi_152.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_152.jpg"
+  },
+  {
+    "id": "Te-pi_323.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_323.jpg"
+  },
+  {
+    "id": "Te-pi_313.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_313.jpg"
+  },
+  {
+    "id": "Te-pi_32.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_32.jpg"
+  },
+  {
+    "id": "Te-pi_321.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_321.jpg"
+  },
+  {
+    "id": "Te-pi_242.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_242.jpg"
+  },
+  {
+    "id": "Te-pi_138.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_138.jpg"
+  },
+  {
+    "id": "Te-pi_165.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_165.jpg"
+  },
+  {
+    "id": "Te-pi_146.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_146.jpg"
+  },
+  {
+    "id": "Te-pi_84.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_84.jpg"
+  },
+  {
+    "id": "Te-pi_257.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_257.jpg"
+  },
+  {
+    "id": "Te-pi_80.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_80.jpg"
+  },
+  {
+    "id": "Te-pi_220.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_220.jpg"
+  },
+  {
+    "id": "Te-pi_58.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_58.jpg"
+  },
+  {
+    "id": "Te-pi_173.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_173.jpg"
+  },
+  {
+    "id": "Te-pi_337.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_337.jpg"
+  },
+  {
+    "id": "Te-pi_109.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_109.jpg"
+  },
+  {
+    "id": "Te-pi_194.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_194.jpg"
+  },
+  {
+    "id": "Te-pi_342.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_342.jpg"
+  },
+  {
+    "id": "Te-pi_266.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_266.jpg"
+  },
+  {
+    "id": "Te-pi_167.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_167.jpg"
+  },
+  {
+    "id": "Te-pi_57.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_57.jpg"
+  },
+  {
+    "id": "Te-pi_35.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_35.jpg"
+  },
+  {
+    "id": "Te-pi_89.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_89.jpg"
+  },
+  {
+    "id": "Te-pi_236.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_236.jpg"
+  },
+  {
+    "id": "Te-pi_396.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_396.jpg"
+  },
+  {
+    "id": "Te-pi_140.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_140.jpg"
+  },
+  {
+    "id": "Te-pi_6.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_6.jpg"
+  },
+  {
+    "id": "Te-pi_219.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_219.jpg"
+  },
+  {
+    "id": "Te-pi_338.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_338.jpg"
+  },
+  {
+    "id": "Te-pi_268.jpg",
+    "truth": "pituitary",
+    "format": "2d",
+    "source": "nickparvar_test",
+    "path": "eval_300\\pituitary\\nickparvar_test_Te-pi_268.jpg"
+  },
+  {
+    "id": "ReMIND-004",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-004"
+  },
+  {
+    "id": "ReMIND-005",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-005"
+  },
+  {
+    "id": "ReMIND-007",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-007"
+  },
+  {
+    "id": "ReMIND-014",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-014"
+  },
+  {
+    "id": "ReMIND-029",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-029"
+  },
+  {
+    "id": "ReMIND-030",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-030"
+  },
+  {
+    "id": "ReMIND-035",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-035"
+  },
+  {
+    "id": "ReMIND-036",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-036"
+  },
+  {
+    "id": "ReMIND-038",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-038"
+  },
+  {
+    "id": "ReMIND-042",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-042"
+  },
+  {
+    "id": "ReMIND-043",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-043"
+  },
+  {
+    "id": "ReMIND-047",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-047"
+  },
+  {
+    "id": "ReMIND-061",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-061"
+  },
+  {
+    "id": "ReMIND-064",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-064"
+  },
+  {
+    "id": "ReMIND-072",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-072"
+  },
+  {
+    "id": "ReMIND-073",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-073"
+  },
+  {
+    "id": "ReMIND-084",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-084"
+  },
+  {
+    "id": "ReMIND-090",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-090"
+  },
+  {
+    "id": "ReMIND-099",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-099"
+  },
+  {
+    "id": "ReMIND-103",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-103"
+  },
+  {
+    "id": "ReMIND-104",
+    "truth": "not_4_classes",
+    "format": "3d_dicom",
+    "source": "remind_excluded",
+    "path": "eval_300\\not_4_classes\\ReMIND-104"
+  },
+  {
+    "id": "BraTS-SSA-00009-000",
+    "truth": "not_4_classes",
+    "format": "3d_nifti",
+    "source": "brats_africa_otherneoplasms",
+    "path": "eval_300\\not_4_classes\\BraTS-SSA-00009-000"
+  },
+  {
+    "id": "BraTS-SSA-00018-000",
+    "truth": "not_4_classes",
+    "format": "3d_nifti",
+    "source": "brats_africa_otherneoplasms",
+    "path": "eval_300\\not_4_classes\\BraTS-SSA-00018-000"
+  },
+  {
+    "id": "BraTS-SSA-00040-000",
+    "truth": "not_4_classes",
+    "format": "3d_nifti",
+    "source": "brats_africa_otherneoplasms",
+    "path": "eval_300\\not_4_classes\\BraTS-SSA-00040-000"
+  },
+  {
+    "id": "BraTS-SSA-00045-000",
+    "truth": "not_4_classes",
+    "format": "3d_nifti",
+    "source": "brats_africa_otherneoplasms",
+    "path": "eval_300\\not_4_classes\\BraTS-SSA-00045-000"
+  },
+  {
+    "id": "BraTS-SSA-00062-000",
+    "truth": "not_4_classes",
+    "format": "3d_nifti",
+    "source": "brats_africa_otherneoplasms",
+    "path": "eval_300\\not_4_classes\\BraTS-SSA-00062-000"
+  },
+  {
+    "id": "BraTS-SSA-00073-000",
+    "truth": "not_4_classes",
+    "format": "3d_nifti",
+    "source": "brats_africa_otherneoplasms",
+    "path": "eval_300\\not_4_classes\\BraTS-SSA-00073-000"
+  },
+  {
+    "id": "BraTS-SSA-00089-000",
+    "truth": "not_4_classes",
+    "format": "3d_nifti",
+    "source": "brats_africa_otherneoplasms",
+    "path": "eval_300\\not_4_classes\\BraTS-SSA-00089-000"
+  },
+  {
+    "id": "BraTS-SSA-00091-000",
+    "truth": "not_4_classes",
+    "format": "3d_nifti",
+    "source": "brats_africa_otherneoplasms",
+    "path": "eval_300\\not_4_classes\\BraTS-SSA-00091-000"
+  },
+  {
+    "id": "BraTS-SSA-00105-000",
+    "truth": "not_4_classes",
+    "format": "3d_nifti",
+    "source": "brats_africa_otherneoplasms",
+    "path": "eval_300\\not_4_classes\\BraTS-SSA-00105-000"
+  }
+]

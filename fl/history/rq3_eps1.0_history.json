@@ -1,0 +1,155 @@
+[
+  {
+    "round": 1,
+    "eval": {
+      "loss": 2.2453514306451994,
+      "accuracy": 0.28635907723169507,
+      "n": 1994
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 2.1459142671654563,
+        "epsilon_spent": 0.35626724260015785
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 1.8050035427855309,
+        "epsilon_spent": 0.3862191548073375
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 2.2904050549985984,
+        "epsilon_spent": 0.42820857041017296
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 0.7788965391165646,
+        "epsilon_spent": 0.3695197511574916
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 1.8827275006017326,
+        "epsilon_spent": 0.43866418672717894
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 3.4749340824307855,
+        "epsilon_spent": 0.4456583301553951
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 2.623099632169071,
+        "epsilon_spent": 0.5683404814575703
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 0.2568052164387851,
+        "epsilon_spent": 0.35167415968896126
+      }
+    ],
+    "elapsed_sec": 5031.458249092102
+  },
+  {
+    "round": 2,
+    "eval": {
+      "loss": 2.1919887166025647,
+      "accuracy": 0.28084252758274825,
+      "n": 1994
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 2.0951730068314536,
+        "epsilon_spent": 0.47030487956711364
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 1.8014876245281317,
+        "epsilon_spent": 0.5098169188461058
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 2.1528174828211926,
+        "epsilon_spent": 0.5661282763200521
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 0.5149058446093363,
+        "epsilon_spent": 0.4878302442929214
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 1.5133638266660594,
+        "epsilon_spent": 0.5824994938989609
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 2.9968704684103575,
+        "epsilon_spent": 0.5918714566207819
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 2.1458208526390186,
+        "epsilon_spent": 0.7727369624526779
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 0.18340406475232585,
+        "epsilon_spent": 0.4642462705378606
+      }
+    ],
+    "elapsed_sec": 5766.073711872101
+  },
+  {
+    "round": 3,
+    "eval": {
+      "loss": 2.111595779179092,
+      "accuracy": 0.2803410230692076,
+      "n": 1994
+    },
+    "fit_metrics": [
+      {
+        "client": "kaggle_nickparvar",
+        "train_loss": 2.050897503881266,
+        "epsilon_spent": 0.5609452241766656
+      },
+      {
+        "client": "kaggle_sartaj_br35h",
+        "train_loss": 1.7318627349098206,
+        "epsilon_spent": 0.6081705020720846
+      },
+      {
+        "client": "cheng_figshare",
+        "train_loss": 2.08246492527509,
+        "epsilon_spent": 0.6759912120467254
+      },
+      {
+        "client": "utsw_glioma",
+        "train_loss": 0.3656413219308099,
+        "epsilon_spent": 0.5819189759210807
+      },
+      {
+        "client": "openneuro_eu_gbm",
+        "train_loss": 1.286391732386417,
+        "epsilon_spent": 0.6970144836578729
+      },
+      {
+        "client": "upenn_gbm_train",
+        "train_loss": 2.597881262773996,
+        "epsilon_spent": 0.7082849841367709
+      },
+      {
+        "client": "remind_glioma",
+        "train_loss": 2.206434586276747,
+        "epsilon_spent": 0.9340491051075627
+      },
+      {
+        "client": "aomic_notumor",
+        "train_loss": 0.14119233792969052,
+        "epsilon_spent": 0.5537050480518321
+      }
+    ],
+    "elapsed_sec": 4475.983968496323
+  }
+]

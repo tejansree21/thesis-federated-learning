@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fedplug workbench</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>fedplug workbench</h1>
+      <p class="sub">Upload your sites' data and, optionally, starting model weights. Every federated mechanism is run fairly against simple baselines, and you get an honest verdict, including what you should not conclude from it.</p>
+    </div>
+    <div class="chips noprint"><span class="chip" title="The server listens on 127.0.0.1 only and files are stored in its sessions folder">Local only: nothing leaves this machine</span><button id="themeBtn" type="button">Theme: auto</button><button id="wipeBtn" type="button">Delete my data</button></div>
+  </header>
+
+  <section class="card" id="s1" aria-labelledby="h1">
+    <h2 id="h1"><span class="stepno">1</span>Add your data</h2>
+    <p class="lede">One CSV per site, or one CSV with a column naming the site. CSV text only; large files are fine up to 300 MB each.</p>
+    <div class="drop" id="drop"><p>Drop CSV files here, or <label style="text-decoration:underline;cursor:pointer">choose files<input id="pick" type="file" accept=".csv,text/csv" multiple hidden></label></p></div>
+    <p id="upMsg" class="note"></p><div id="fileList"></div>
+    <details><summary>Optional: starting model weights (.npz)</summary>
+      <p class="note">An .npz file whose arrays are named in order (w0, w1, …): for the MLP W1 (features × hidden), b1, W2 (hidden × classes), b2; for the linear model W (features × classes), b. Regression has one output. Weights are a starting point for training, not a finished model, and are never unpickled. The next step tells you the exact shapes your features need.</p>
+      <label><input id="pickW" type="file" accept=".npz"></label> <span id="wMsg" class="note"></span></details>
+    <h3>Or try an example</h3><div id="demos" class="chips"></div>
+  </section>
+
+  <section class="card locked" id="s2" aria-labelledby="h2">
+    <h2 id="h2"><span class="stepno">2</span>Describe the task and check the federation</h2>
+    <p class="lede">The check tells you whether federated averaging is even possible on these files, and profiles how different the sites are.</p>
+    <div id="form"></div><div id="inspect"></div>
+  </section>
+
+  <section class="card locked" id="s3" aria-labelledby="h3t">
+    <h2 id="h3t"><span class="stepno">3</span>Run the comparison</h2>
+    <p class="lede">Fair mode gives every method its own learning rate and number of rounds, chosen on validation rows that are never test rows. Quick mode uses one setting for all and can make slow-starting methods look worse than they are.</p>
+    <h3>Mechanisms</h3><div class="mech" id="mechGrid"></div>
+    <div class="row" style="margin-top:12px">
+      <div class="col"><label class="f">Mode</label><label><input type="radio" name="cMode" value="fair" checked> Fair (recommended)</label><br><label><input type="radio" name="cMode" value="quick"> Quick</label></div>
+      <div class="col"><label class="f" for="cRounds">Rounds (base)</label><input id="cRounds" type="number" min="2" max="100" value="30"> <label class="f" for="cEpochs" style="display:inline">Local epochs</label> <input id="cEpochs" type="number" min="1" max="10" value="2"></div>
+      <div class="col"><label class="f" for="cSeeds">Seeds</label><input id="cSeeds" type="number" min="1" max="10" value="3"> <label class="f" for="cLr" style="display:inline">Quick-mode learning rate</label> <input id="cLr" type="number" min="0.0001" max="2" step="0.01" value="0.05"> <label class="f" for="cMu" style="display:inline">FedProx mu</label> <input id="cMu" type="number" min="0" max="10" step="0.01" value="0.01"></div>
+    </div>
+    <p><button id="estBtn" type="button">Estimate time</button> <button id="runBtn" type="button" class="primary">Run</button> <button id="stopBtn" type="button" disabled>Stop</button> <span id="estMsg" class="note"></span> <span id="runMsg" class="note"></span></p>
+    <div id="estBox"></div>
+    <div class="progress" aria-hidden="true"><div id="prog"></div></div><div id="progTxt" class="note" role="status"></div>
+  </section>
+
+  <section class="card locked" id="s4" aria-labelledby="h4">
+    <h2 id="h4"><span class="stepno">4</span>Results</h2>
+    <div id="exports" class="noprint" hidden><button id="dlReport" type="button" class="primary">Download report (HTML)</button> <button id="dlJson" type="button">Results (JSON)</button> <button id="dlCsv" type="button">Per-site numbers (CSV)</button></div>
+    <div id="results"></div>
+  </section>
+</div>
+<script src="/static/results.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
